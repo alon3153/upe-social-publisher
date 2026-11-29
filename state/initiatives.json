@@ -18802,7 +18802,7 @@
     "channel": "leads",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "salesforce-attribution-fix",
-    "owner": "מנהל CRM מכין; Alon מאשר ומפיץ",
+    "owner": "אחראי CRM מפיץ; אלון מאשר לפני הפצה",
     "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות."
   },
   "2769e4c7": {
@@ -18963,8 +18963,8 @@
     "channel": "linkedin",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "linkedin-executive-posting",
-    "owner": "Content team drafts; מנכ\"ל/מנהל בכיר + Alon approves",
-    "success_metric": "מנועי AI שנבדקו (לא אזכורים): בסיס 2; יעד המדד 3. יש להשוות תקופות תואמות.",
+    "owner": "מנהל תוכן מכין טיוטות carousel; מנכ\"ל מאשר ומפרסם מפרופיל אישי",
+    "success_metric": "קליקים אורגניים/שבוע: בסיס 58; יעד המדד 300. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
@@ -19030,8 +19030,8 @@
     "channel": "tiktok",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "tiktok-behind-scenes",
-    "owner": "Content team drafts; Alon approves כל קליפ",
-    "success_metric": "נוכחות סושיאל (רצפה): בסיס 46.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+    "owner": "מפיק תוכן מצלם ומגיש; אלון מאשר לפני פרסום",
+    "success_metric": "נוכחות סושיאל (רצפה): בסיס 45.0; יעד המדד 5. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
@@ -19176,8 +19176,8 @@
     "channel": "google_organic_geo",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "top3-keyword-ranking-push",
-    "owner": "SEO lead מכין טיוטה; Alon מאשר לפני פרסום",
-    "success_metric": "קליקים אורגניים/שבוע: בסיס 71; יעד המדד 300. יש להשוות תקופות תואמות.",
+    "owner": "מנהל SEO מכין טיוטה; אלון מאשר לפני פרסום",
+    "success_metric": "מונחי מעקב ב-Top-3: בסיס 1; יעד המדד 3. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0
   },
   "1a8a9cc9": {
@@ -19229,7 +19229,7 @@
   "bb4455b5": {
     "id": "bb4455b5",
     "title": "אלון נדרש להפעיל קרדיט API ל-ChatGPT: OpenAI מציעה מאז 28 אוקטובר 2026 עד $500/חודש ב-API credits לחברי ChatGPT Pro ו-Business. יש לכנס את ChatGPT subscription לארגון API בחשבון הקיים ולהפעיל את ה-benefit בהגדרות Billing. זוהי בעיה אדמינית, לא שיווקית — אין להחליף את המדידה בנתון אחר.",
-    "status": "awaiting_approval",
+    "status": "approved",
     "revisions": 1,
     "history": [
       {
