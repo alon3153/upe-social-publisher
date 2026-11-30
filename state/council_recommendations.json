@@ -1,42 +1,20 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "scores": {
     "instagram": 42,
     "facebook": 25,
     "tiktok": 10,
-    "linkedin": 61,
-    "youtube": 38,
-    "google_organic_geo": 28,
-    "overall": 62
+    "linkedin": 68,
+    "youtube": 50,
+    "google_organic_geo": 22,
+    "overall": 61
   },
   "recommendations": [
     {
       "category": "gated",
       "priority": "P0",
-      "action_key": "top3-keyword-ranking-push",
-      "owner": "מנהל SEO מכין טיוטה; אלון מאשר לפני פרסום",
-      "success_metric": "מונחי מעקב ב-Top-3: בסיס 1; יעד המדד 3. יש להשוות תקופות תואמות.",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "מונחי מעקב ב-Top-3",
-        "value": 1,
-        "target": 3,
-        "unit": "",
-        "status": "❌"
-      },
-      "evidence_url": "https://www.foursets.com/blog/b2b-seo-statistics",
-      "target_url": "https://upe.co.il/הפקת-כנסים/",
-      "action": "בדוק update_required מתועד לדפי הזדמנות מחוץ ל-cooldown (הפקת-אירועי-חברה pos.17.4/385imp; הפקות-אירועים-לחברות cooldown עד 2026-12-13). עבור דפים עם issue פתוח — הכן טיוטת עדכון ממוקד: תשובה-ראשית, FAQ תואם כוונת קנייה, אין שכתוב ללא issue מתועד. דפי הפקת-כנסים וכנסים-לחברות-הייטק cooldown מסתיים 2026-11-29 — פתח הערכה.",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "google_organic_geo",
-      "status": "candidate",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
-    },
-    {
-      "category": "gated",
-      "priority": "P0",
       "action_key": "salesforce-attribution-fix",
-      "owner": "אחראי CRM מפיץ; אלון מאשר לפני הפצה",
+      "owner": "ניהול תפעול / Alon מאשר",
       "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
@@ -48,7 +26,7 @@
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הפץ את טיוטת הנחיית ייחוס המקורות הקיימת (deliverable: lead-source-guidance.md, status: draft_ready, לא הופצה). הגדר כלל: בדוק referrer + UTM ב-GA4/GSC לפני שמירת Other או (none). שינוי תווית אינו מוסיף לידים לספירה הכוללת.",
+      "action": "הפץ את טיוטת הנחיית הייחוס הקיימת (lead-source-guidance.md, status: draft_ready, לא הופצה) — הגדר כלל ברור ל-Other ו-(none): בדוק referrer + UTM ב-GA4 לפני שמירת מקור; שינוי תווית אינו מוסיף לידים לספירה",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "channel": "leads",
       "status": "candidate",
@@ -57,42 +35,20 @@
     {
       "category": "gated",
       "priority": "P1",
-      "action_key": "linkedin-executive-posting",
-      "owner": "מנהל תוכן מכין טיוטות carousel; מנכ\"ל מאשר ומפרסם מפרופיל אישי",
-      "success_metric": "קליקים אורגניים/שבוע: בסיס 58; יעד המדד 300. יש להשוות תקופות תואמות.",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "קליקים אורגניים/שבוע",
-        "value": 58,
-        "target": 300,
-        "unit": "",
-        "status": "❌"
-      },
-      "evidence_url": "https://www.overthetopseo.com/linkedin-marketing-b2b-lead-generation-2026-2/",
-      "target_url": null,
-      "action": "הכן 3 טיוטות carousel PDF (8-12 שקפים) מפרופיל מנכ\"ל — נושאים: תובנה מהפקה אמיתית, שאלת קנייה מוכחת (מהרשימה: 'כמה עולה הפקת כנס לחברת הייטק'), lesson learned מ-1,500 אירועים. כל פוסט ממתין לאישור מפורש. ללא ערבות reach.",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "linkedin",
-      "status": "candidate",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
-    },
-    {
-      "category": "gated",
-      "priority": "P2",
       "action_key": "tiktok-behind-scenes",
-      "owner": "מפיק תוכן מצלם ומגיש; אלון מאשר לפני פרסום",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 45.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+      "owner": "מפיק תוכן / Alon מאשר",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 47.0; יעד המדד 5. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
-        "value": 45.0,
+        "value": 47.0,
         "target": 5,
         "unit": "",
         "status": "✅"
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הפעל initiative dc82116b: 3 קליפים 'מאחורי הקלעים' (60 שניות, vertical, ללא תסריט) מהפקה אמיתית — פרסם ב-TikTok ושתף כ-Reels ב-Instagram לחיסכון בתפוקה. TikTok הציג ב-7 ימים קודמים 17,352 חשיפות ו-846 אינטראקציות (ER 4.88%) — פוטנציאל מדוד. כל קליפ ממתין לאישור מפורש.",
+      "action": "צלם 3 קליפים vertical 60 שניות ללא תסריט מהפקה אמיתית — פרסם ב-TikTok ושתף ב-Instagram Reels לחיסכון בתפוקה; כל קליפ ממתין לאישור; מדוד reach ו-interactions לעומת ממוצע Instagram הנוכחי (45 impressions/פוסט)",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "channel": "tiktok",
       "status": "candidate",

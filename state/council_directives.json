@@ -1,57 +1,40 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי תוכן LinkedIn: carousel PDF (8-12 שקפים) בפרופיל אישי של מנהל — נושא: 'כמה עולה הפקת כנס בחו\"ל?' — למדוד dwell-time ו-saves לעומת פוסטי טקסט קיימים",
+      "action": "ניסוי קצב LinkedIn: הפחת ל-3-4 פוסטים/שבוע מדף החברה ובדוק אם ה-reach לפוסט עולה — מדוד reach ממוצע לפוסט לפני ואחרי במשך 3 שבועות",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "linkedin",
       "evidence": {
         "source": "scorecard",
-        "metric": "Engagement rate",
-        "value": 0.06,
-        "target": 2.0,
-        "unit": "%",
-        "status": "❌"
-      },
-      "status": "candidate",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "Engagement rate: בסיס 0.06; יעד המדד 2.0. יש להשוות תקופות תואמות."
-    },
-    {
-      "category": "safe_auto",
-      "action": "ניסוי hashtag מצומצם ב-LinkedIn: 3-5 תגיות ספציפיות (#MICE #הפקתאירועים #IncentiveTravel) במקום ריבוי תגיות — למדוד reach לאחר 4 שבועות",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "linkedin",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "מונחי מעקב ב-Top-3",
-        "value": 1,
-        "target": 3,
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 47.0,
+        "target": 5,
         "unit": "",
-        "status": "❌"
+        "status": "✅"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "מונחי מעקב ב-Top-3: בסיס 1; יעד המדד 3. יש להשוות תקופות תואמות."
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 47.0; יעד המדד 5. יש להשוות תקופות תואמות."
     },
     {
       "category": "safe_auto",
-      "action": "הגדר עמודות תוכן שבועיות ל-Instagram: 40% תובנות מקצועיות, 30% behind-the-scenes אמיתי מהפקה, 20% case-data, 10% promotional — תבנית לצוות הפקה לפני אישור",
+      "action": "זוויות תוכן Instagram: בדוק ניסוי בין reels 'before/after setup' (30 שניות) לבין תמונות סטטיות — השווה impressions ו-reach לפוסט ב-3 שבועות",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "instagram",
       "evidence": {
         "source": "scorecard",
         "metric": "Engagement rate",
-        "value": 0.06,
+        "value": 0.12,
         "target": 2.0,
         "unit": "%",
         "status": "❌"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "Engagement rate: בסיס 0.06; יעד המדד 2.0. יש להשוות תקופות תואמות."
+      "success_metric": "Engagement rate: בסיס 0.12; יעד המדד 2.0. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
@@ -60,7 +43,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "instagram": {
-      "max_posts_per_week": 5,
+      "max_posts_per_week": 7,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
@@ -78,8 +61,8 @@
   },
   "channel_priority": [
     "linkedin",
-    "instagram",
     "youtube",
+    "instagram",
     "facebook",
     "tiktok"
   ],
