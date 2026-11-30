@@ -18802,7 +18802,7 @@
     "channel": "leads",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "salesforce-attribution-fix",
-    "owner": "אחראי CRM מפיץ; אלון מאשר לפני הפצה",
+    "owner": "ניהול תפעול / Alon מאשר",
     "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות."
   },
   "2769e4c7": {
@@ -19026,12 +19026,12 @@
     "created": "2026-09-30",
     "updated": "2026-10-06",
     "kind": "recommendation",
-    "priority": "P2",
+    "priority": "P1",
     "channel": "tiktok",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "tiktok-behind-scenes",
-    "owner": "מפיק תוכן מצלם ומגיש; אלון מאשר לפני פרסום",
-    "success_metric": "נוכחות סושיאל (רצפה): בסיס 45.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+    "owner": "מפיק תוכן / Alon מאשר",
+    "success_metric": "נוכחות סושיאל (רצפה): בסיס 47.0; יעד המדד 5. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
