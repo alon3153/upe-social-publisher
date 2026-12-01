@@ -1,40 +1,74 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי קצב LinkedIn: הפחת ל-3-4 פוסטים/שבוע מדף החברה ובדוק אם ה-reach לפוסט עולה — מדוד reach ממוצע לפוסט לפני ואחרי במשך 3 שבועות",
+      "action": "ניסוי GSC CTR: זהה 5 שאילתות עם 100+ חשיפות ו-CTR מתחת ל-2% (לא בcooldown); כתוב 3 גרסאות כותרת לכל עמוד (פונקציונלית / סקרנות / תוצאה) — שמור כטיוטה לאישור; מדוד CTR לאחר 28 יום",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "google_organic_geo",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "קליקים אורגניים/שבוע",
+        "value": 58,
+        "target": 300,
+        "unit": "",
+        "status": "❌"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "קליקים אורגניים/שבוע: בסיס 58; יעד המדד 300. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "ניסוי תוכן LinkedIn מנהלים: 1 פרופיל מנהל בכיר, 2 פוסטים/שבוע בפורמט insight קצר (טקסט + hook חזק בשורה ראשונה) — מדוד impressions ו-engagement vs. פוסטי דף החברה לאחר 6 שבועות",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "linkedin",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
-        "value": 47.0,
+        "value": 48.0,
         "target": 5,
         "unit": "",
         "status": "✅"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 47.0; יעד המדד 5. יש להשוות תקופות תואמות."
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 48.0; יעד המדד 5. יש להשוות תקופות תואמות."
     },
     {
       "category": "safe_auto",
-      "action": "זוויות תוכן Instagram: בדוק ניסוי בין reels 'before/after setup' (30 שניות) לבין תמונות סטטיות — השווה impressions ו-reach לפוסט ב-3 שבועות",
+      "action": "ניסוי hashtag ספרדי: בפוסטים הספרדיים הקיימים ב-Instagram ו-LinkedIn, החלף hashtags גנריים ב-3-5 תגיות ספציפיות (#EventosCorporativosEspaña #IncentiveTravel #MICESpain) — מדוד reach ספרדי לאחר 4 שבועות",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "instagram",
       "evidence": {
         "source": "scorecard",
-        "metric": "Engagement rate",
-        "value": 0.12,
-        "target": 2.0,
-        "unit": "%",
+        "metric": "מונחי מעקב ב-Top-3",
+        "value": 1,
+        "target": 3,
+        "unit": "",
         "status": "❌"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "Engagement rate: בסיס 0.12; יעד המדד 2.0. יש להשוות תקופות תואמות."
+      "success_metric": "מונחי מעקב ב-Top-3: בסיס 1; יעד המדד 3. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "הוראת cadence Facebook: הגבל ל-2 פוסטים/שבוע; העדף תוכן עם תמונה ו-hook שאלתי — בדוק אם interactions עולות לפי נפח מופחת לאחר 30 יום",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "facebook",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 48.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 48.0; יעד המדד 5. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
@@ -43,7 +77,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "instagram": {
-      "max_posts_per_week": 7,
+      "max_posts_per_week": 4,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
@@ -61,8 +95,8 @@
   },
   "channel_priority": [
     "linkedin",
-    "youtube",
     "instagram",
+    "youtube",
     "facebook",
     "tiktok"
   ],
