@@ -54,7 +54,9 @@ def _outreach_html(scorecard, top=10):
     if not targets:
         return ""
     labels = {"competitor": "מתחרה — לא יעד פנייה", "editorial": "מקור מערכתי — לבדיקה לפני פנייה",
-              "directory": "מדריך חברות — לבדיקה לפני רישום", "unverified": "טרם סווג — לא יעד פנייה"}
+              "directory": "מדריך חברות — לבדיקה לפני רישום", "awards": "תחרות פרסים — מועמדות להגשה (אלון)",
+              "reference": "אנציקלופדיה — לא יעד פנייה; עבודת ישות דרך Wikidata",
+              "unverified": "טרם סווג — לסיווג ידני"}
     items = "".join(
         f'<li dir="rtl" style="text-align:right;"><span dir="ltr">{t["domain"]}</span>'
         f' — {t["citations"]} ציטוטים · {labels[t["kind"]]}</li>' for t in targets)

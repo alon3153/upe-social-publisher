@@ -172,14 +172,24 @@ def run_probe(questions, models, ask_fn, judge_fn, on_date=None):
 
 # Conservative reviewed domains: a citation alone does not establish outreach suitability.
 EDITORIAL_DOMAINS = {'bizbash.com', 'ctech.com', 'calcalistech.com', 'pcma.org', 'mpi.org'}
-DIRECTORY_DOMAINS = {'clutch.co', 'sortlist.com'}
+# dmc.travel: "Destination Management Companies in Europe" listing (homepage title, verified 02.12.2026).
+DIRECTORY_DOMAINS = {'clutch.co', 'sortlist.com', 'dmc.travel'}
+# Industry awards an agency can enter -- a submission, not an outreach email.
+AWARDS_DOMAINS = {'eventex.com'}
+# Encyclopedic sources: never a pitch target (COI); entity work goes through Wikidata.
+REFERENCE_DOMAINS = {'wikipedia.org', 'wikidata.org'}
+# Added 02.12.2026 after a live homepage check of each domain: everafterpro.co.il,
+# overseasevents.co.il and by-p.com are Israeli corporate-event producers; maritz.com
+# is a global events/incentives agency already named in the competitor list.
 COMPETITOR_DOMAINS = {'corporateoptics.com', 'gogather.com', 'naboo.app', 'pinchevents.co.il',
-                      'bcdme.com', 'promarket.co.il', 'eron.co.il', 'mci-group.com', 'kenes.com'}
+                      'bcdme.com', 'promarket.co.il', 'eron.co.il', 'mci-group.com', 'kenes.com',
+                      'everafterpro.co.il', 'overseasevents.co.il', 'by-p.com', 'maritz.com'}
 
 
 def citation_kind(host):
     for domains, kind in ((COMPETITOR_DOMAINS, 'competitor'), (EDITORIAL_DOMAINS, 'editorial'),
-                          (DIRECTORY_DOMAINS, 'directory')):
+                          (DIRECTORY_DOMAINS, 'directory'), (AWARDS_DOMAINS, 'awards'),
+                          (REFERENCE_DOMAINS, 'reference')):
         if any(host == d or host.endswith('.' + d) for d in domains):
             return kind
     return 'unverified'
@@ -202,7 +212,7 @@ def outreach_targets(scorecard, top=15):
                 counts[host] += 1
                 examples.setdefault(host, u)
     return [{"domain": d, "citations": n, "example": examples[d], "kind": citation_kind(d),
-             "outreach_eligible": citation_kind(d) in ("editorial", "directory")} for d, n in counts.most_common(top)]
+             "outreach_eligible": citation_kind(d) in ("editorial", "directory", "awards")} for d, n in counts.most_common(top)]
 
 
 def append_history(scorecard, path):

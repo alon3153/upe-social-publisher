@@ -125,7 +125,7 @@ def filter_actions(actions, items):
             domains = re.findall(r'(?<![\w@])(?:[a-z0-9-]+\.)+[a-z]{2,}(?![\w])', text.lower())
             if any(citation_kind(d.removeprefix('www.')) == 'competitor' for d in domains):
                 continue
-            if any(citation_kind((urlsplit(u).hostname or '').lower()) in ('competitor', 'unverified') for u in targets):
+            if any(citation_kind((urlsplit(u).hostname or '').lower()) in ('competitor', 'reference', 'unverified') for u in targets):
                 continue
         if kind not in ('observe', 'verify', 'outreach_draft', 'create', 'update'):
             continue

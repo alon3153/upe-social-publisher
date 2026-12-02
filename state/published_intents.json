@@ -52,14 +52,15 @@
       "last_verified": "2026-12-06"
     },
     "cmp_il_criteria": {
-      "slug": "how-to-choose-global-corporate-event-conference-production-company",
-      "url": "https://upe.co.il/en/how-to-choose-global-corporate-event-conference-production-company/",
+      "slug": "choosing-global-corporate-event-conference-production-company",
+      "url": "https://upe.co.il/en/choosing-global-corporate-event-conference-production-company/",
       "lang": "he",
       "last_published": "2026-08-30",
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-12-06"
+      "last_verified": "2026-12-06",
+      "redirected_from": "https://upe.co.il/en/how-to-choose-global-corporate-event-conference-production-company/"
     },
     "ex_es_elegir": {
       "slug": "como-elegir-productora-eventos-corporativos-congreso-internacional",
