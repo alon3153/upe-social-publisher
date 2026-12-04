@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source_key": "executor",
-  "generated_at": "2026-12-03T06:51:15.829770+00:00",
-  "workflow_run_id": "47053180738",
+  "generated_at": "2026-12-04T06:38:52.456047+00:00",
+  "workflow_run_id": "47282891517",
   "status": "ok",
   "complete": true,
   "drafting_complete": true,
