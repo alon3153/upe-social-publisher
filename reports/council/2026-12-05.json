@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-05",
+  "scorecard": {
+    "rows": [
+      {
+        "metric": "לידים לפי ההגדרה התפעולית (30 ימים)",
+        "value": 13,
+        "target": 10,
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "Website leads (not paid)",
+        "value": 6,
+        "target": 3,
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "קליקים אורגניים/שבוע",
+        "value": 48,
+        "target": 300,
+        "unit": "",
+        "status": "❌",
+        "window_from": "2026-11-27",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03",
+        "weekly_avg_28d": 93.0
+      },
+      {
+        "metric": "מונחי מעקב ב-Top-3",
+        "value": 0,
+        "target": 3,
+        "unit": "",
+        "status": "❌",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03",
+        "tracked_terms": []
+      },
+      {
+        "metric": "מנועי AI שנבדקו (לא אזכורים)",
+        "value": 3,
+        "target": 3,
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-12-04",
+        "window_to": "2026-12-04",
+        "snapshot_date": "2026-12-04",
+        "failed_engines": {},
+        "note": ""
+      },
+      {
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 38.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "ממוצע קליקים שבועי מ-28 יום (מידע)",
+        "value": 93.0,
+        "target": 300,
+        "unit": "",
+        "status": "—",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "metric": "מונחי Top-3 בכל השאילתות (מידע)",
+        "value": 13,
+        "target": null,
+        "unit": "",
+        "status": "—",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "metric": "שיעור אזכור לא-ממותג (מידע)",
+        "value": 34.4,
+        "target": null,
+        "unit": "%",
+        "status": "—",
+        "window_from": "2026-12-04",
+        "window_to": "2026-12-04",
+        "snapshot_date": "2026-12-04",
+        "by_engine": {
+          "claude": 44,
+          "chatgpt": 28,
+          "gemini": 31
+        },
+        "engines_detail": "claude 44, chatgpt 28, gemini 31"
+      },
+      {
+        "metric": "שאלות עם ציטוט במנוע Perplexity (מדידה נפרדת)",
+        "value": 4,
+        "target": 7,
+        "unit": "",
+        "status": "—",
+        "window_from": "2026-12-03",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "metric": "צמיחת חשיפות",
+        "value": -98.6,
+        "target": 10,
+        "unit": "%",
+        "status": "❌",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "Engagement rate",
+        "value": 8.52,
+        "target": 2.0,
+        "unit": "%",
+        "status": "✅",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "חשיפות (תקופה)",
+        "value": 1326,
+        "target": "↑",
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "עדכניות snapshot אורגני (ימים)",
+        "value": 2,
+        "target": "≤8",
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-12-03",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "metric": "ייחוס לידים",
+        "value": "לא-מיוחס",
+        "target": "מקור אמיתי",
+        "unit": "",
+        "status": "❌",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      }
+    ],
+    "scored_rows": [
+      {
+        "metric": "לידים לפי ההגדרה התפעולית (30 ימים)",
+        "value": 13,
+        "target": 10,
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "Website leads (not paid)",
+        "value": 6,
+        "target": 3,
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "קליקים אורגניים/שבוע",
+        "value": 48,
+        "target": 300,
+        "unit": "",
+        "status": "❌",
+        "window_from": "2026-11-27",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03",
+        "weekly_avg_28d": 93.0
+      },
+      {
+        "metric": "מונחי מעקב ב-Top-3",
+        "value": 0,
+        "target": 3,
+        "unit": "",
+        "status": "❌",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03",
+        "tracked_terms": []
+      },
+      {
+        "metric": "מנועי AI שנבדקו (לא אזכורים)",
+        "value": 3,
+        "target": 3,
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-12-04",
+        "window_to": "2026-12-04",
+        "snapshot_date": "2026-12-04",
+        "failed_engines": {},
+        "note": ""
+      },
+      {
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 38.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      }
+    ],
+    "context_rows": [
+      {
+        "metric": "ממוצע קליקים שבועי מ-28 יום (מידע)",
+        "value": 93.0,
+        "target": 300,
+        "unit": "",
+        "status": "—",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "metric": "מונחי Top-3 בכל השאילתות (מידע)",
+        "value": 13,
+        "target": null,
+        "unit": "",
+        "status": "—",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "metric": "שיעור אזכור לא-ממותג (מידע)",
+        "value": 34.4,
+        "target": null,
+        "unit": "%",
+        "status": "—",
+        "window_from": "2026-12-04",
+        "window_to": "2026-12-04",
+        "snapshot_date": "2026-12-04",
+        "by_engine": {
+          "claude": 44,
+          "chatgpt": 28,
+          "gemini": 31
+        },
+        "engines_detail": "claude 44, chatgpt 28, gemini 31"
+      },
+      {
+        "metric": "שאלות עם ציטוט במנוע Perplexity (מדידה נפרדת)",
+        "value": 4,
+        "target": 7,
+        "unit": "",
+        "status": "—",
+        "window_from": "2026-12-03",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "metric": "צמיחת חשיפות",
+        "value": -98.6,
+        "target": 10,
+        "unit": "%",
+        "status": "❌",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "Engagement rate",
+        "value": 8.52,
+        "target": 2.0,
+        "unit": "%",
+        "status": "✅",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "חשיפות (תקופה)",
+        "value": 1326,
+        "target": "↑",
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "metric": "עדכניות snapshot אורגני (ימים)",
+        "value": 2,
+        "target": "≤8",
+        "unit": "",
+        "status": "✅",
+        "window_from": "2026-12-03",
+        "window_to": "2026-12-03",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "metric": "ייחוס לידים",
+        "value": "לא-מיוחס",
+        "target": "מקור אמיתי",
+        "unit": "",
+        "status": "❌",
+        "window_from": "2026-11-06",
+        "window_to": "2026-12-05",
+        "snapshot_date": "2026-12-05"
+      }
+    ],
+    "coverage_percent": 100,
+    "warnings": [
+      "ספירת הלידים כוללת הזדמנויות ופניות טופס שלא סומנו כלא מתאימות; אינה הוכחה שכל פנייה הוסמכה במכירות.",
+      "מדידת מנועי AI מתאריך 2026-12-04: ציטוטי כתובת או תווית דומיין ממקור חיפוש, בשאלות לא ממותגות; אינה מדידת מקום ראשון."
+    ],
+    "components": {
+      "qualified_leads": 1.3,
+      "digital_leads": 2.0,
+      "organic": 0.08,
+      "aeo": 1.0,
+      "social_presence": 1.0
+    },
+    "weighted": 82,
+    "passed": 4,
+    "total": 6,
+    "impressions_growth_pct": -98.6,
+    "posts_per_week": 38.0,
+    "lead_attribution": {
+      "by_source": {
+        "Web-Organic": 1,
+        "Existing Customer": 4,
+        "Web": 5,
+        "Facebook": 1,
+        "Other": 2
+      },
+      "dominant_source": "Web",
+      "dominant_share_pct": 38,
+      "attribution_gap": true,
+      "note": "2/13 ברשומות מקור עמום או ברירת מחדל. אין לשייך אותן לערוץ דיגיטלי מסוים ללא ראיה ואין להסיק שיעור המרה מחלוקת המקורות."
+    }
+  },
+  "verdict": {
+    "verdict_summary": "4 מתוך 6 מדדים הגיעו ליעד; כיסוי הנתונים 100%. הפערים והעמידה ביעדים מפורטים להלן. אין בנתונים הוכחה לסיבת השינוי או לרווחיות ערוץ.",
+    "scores": {
+      "instagram": 55,
+      "facebook": 42,
+      "tiktok": 10,
+      "linkedin": 70,
+      "youtube": 20,
+      "google_organic_geo": 22,
+      "overall": 58
+    },
+    "what_worked": [
+      "לידים לפי ההגדרה התפעולית (30 ימים): 13; יעד 10.",
+      "Website leads (not paid): 6; יעד 3.",
+      "מנועי AI שנבדקו (לא אזכורים): 3; יעד 3.",
+      "נוכחות סושיאל (רצפה): 38.0; יעד 5."
+    ],
+    "what_failed": [
+      "קליקים אורגניים/שבוע: 48; יעד 300.",
+      "מונחי מעקב ב-Top-3: 0; יעד 3."
+    ],
+    "auto_fixes": [
+      {
+        "category": "safe_auto",
+        "action": "ניסוי hashtag ותזמון ב-LinkedIn: בחן פוסטים עם hashtag ממוקד (#MICE #הפקתאירועים #incentivetravel) בשעות 08:00-10:00 שלישי-חמישי, ומדוד ER ו-reach לעומת פוסטים ללא hashtag — 4 שבועות, 8 פוסטים לכל קבוצה.",
+        "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+        "channel": "linkedin",
+        "evidence": {
+          "source": "scorecard",
+          "metric": "נוכחות סושיאל (רצפה)",
+          "value": 38.0,
+          "target": 5,
+          "unit": "",
+          "status": "✅"
+        },
+        "status": "candidate",
+        "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+        "success_metric": "נוכחות סושיאל (רצפה): בסיס 38.0; יעד המדד 5. יש להשוות תקופות תואמות."
+      },
+      {
+        "category": "safe_auto",
+        "action": "ניסוי תוכן YouTube: הכן סקריפט לשאלת קונה עם ביקוש GSC מוכח — 'מה כולל השירות של חברת הפקה מקצה לקצה?' (pos 2.8, 18 impressions) — פורמט talking-head 5-7 דקות, תיאור 300+ מילים, timestamp, קישור לדף שירות רלוונטי. פרסום ממתין לאישור.",
+        "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+        "channel": "youtube",
+        "evidence": {
+          "source": "scorecard",
+          "metric": "קליקים אורגניים/שבוע",
+          "value": 48,
+          "target": 300,
+          "unit": "",
+          "status": "❌"
+        },
+        "status": "candidate",
+        "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+        "success_metric": "קליקים אורגניים/שבוע: בסיס 48; יעד המדד 300. יש להשוות תקופות תואמות."
+      },
+      {
+        "category": "safe_auto",
+        "action": "ניסוי Instagram: סדרת 'יעד אחד בשקף' (carousel 5 שקפים, עברית) — בחן אם reach>400 בפוסט בודד (לעומת ממוצע 28 הנוכחי) ב-3 פוסטים רצופים לפני הרחבה.",
+        "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+        "channel": "instagram",
+        "evidence": {
+          "source": "scorecard",
+          "metric": "נוכחות סושיאל (רצפה)",
+          "value": 38.0,
+          "target": 5,
+          "unit": "",
+          "status": "✅"
+        },
+        "status": "candidate",
+        "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+        "success_metric": "נוכחות סושיאל (רצפה): בסיס 38.0; יעד המדד 5. יש להשוות תקופות תואמות."
+      },
+      {
+        "category": "safe_auto",
+        "action": "הכן רשימת מונחי GSC עם pos 4-15 ו-impressions>100 (גיבוש pos.3/652 impressions, אירועים לחברות pos.19.5/922 impressions) ותעד עבור כל אחד: האם קיים דף ממוקד, האם update_required=true, ומהו cooldown status — פלט לטבלה לאישור לפני כל עדכון דף.",
+        "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+        "channel": "google_organic_geo",
+        "evidence": {
+          "source": "scorecard",
+          "metric": "מונחי מעקב ב-Top-3",
+          "value": 0,
+          "target": 3,
+          "unit": "",
+          "status": "❌"
+        },
+        "status": "candidate",
+        "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+        "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות."
+      }
+    ],
+    "channel_cadence": {
+      "facebook": {
+        "max_posts_per_week": 2,
+        "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+      },
+      "instagram": {
+        "max_posts_per_week": 5,
+        "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+      },
+      "linkedin": {
+        "max_posts_per_week": 4,
+        "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+      },
+      "tiktok": {
+        "max_posts_per_week": 3,
+        "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+      },
+      "youtube": {
+        "max_posts_per_week": 1,
+        "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+      }
+    },
+    "recommendations": [
+      {
+        "category": "gated",
+        "priority": "P0",
+        "action_key": "salesforce-attribution-fix",
+        "owner": "executor drafts; Alon approves",
+        "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות.",
+        "evidence": {
+          "source": "scorecard",
+          "metric": "ייחוס לידים",
+          "value": "לא-מיוחס",
+          "target": "מקור אמיתי",
+          "unit": "",
+          "status": "❌"
+        },
+        "evidence_url": null,
+        "target_url": null,
+        "action": "הפץ את lead-source-guidance.md הקיים (status: draft_ready, לא הופץ) לכל מי שנוגע ב-CRM. הגדר כלל: רשומות 'Other' ו-(none) חייבות אימות referrer+UTM ב-GA4/GSC לפני שמירה. אין ליצור מסמך חדש — הטיוטה קיימת.",
+        "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+        "channel": "leads",
+        "status": "candidate",
+        "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
+      },
+      {
+        "category": "gated",
+        "priority": "P0",
+        "action_key": "top3-keyword-ranking-push",
+        "owner": "executor drafts; Alon approves",
+        "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
+        "evidence": {
+          "source": "scorecard",
+          "metric": "מונחי מעקב ב-Top-3",
+          "value": 0,
+          "target": 3,
+          "unit": "",
+          "status": "❌"
+        },
+        "evidence_url": null,
+        "target_url": "https://upe.co.il/הפקות-אירועים-לחברות/",
+        "action": "בדוק אם דף /הפקות-אירועים-לחברות/ (cooldown עד 2026-12-13, מוצא מ-cooldown בתאריך זה) מכיל update_required פתוח ומתועד לאחר המועד. אם כן — הכן טיוטת עדכון ממוקד: תשובה-ראשית בפסקה הראשונה, FAQ תואם כוונת קנייה עבור מונח 'אירועים לחברות' (pos 19.5, 922 impressions). אל תשכתב ללא issue מתועד.",
+        "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+        "channel": "google_organic_geo",
+        "status": "candidate",
+        "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
+      },
+      {
+        "category": "gated",
+        "priority": "P1",
+        "action_key": "linkedin-executive-posting",
+        "owner": "executor drafts; Alon approves",
+        "success_metric": "קליקים אורגניים/שבוע: בסיס 48; יעד המדד 300. יש להשוות תקופות תואמות.",
+        "evidence": {
+          "source": "scorecard",
+          "metric": "קליקים אורגניים/שבוע",
+          "value": 48,
+          "target": 300,
+          "unit": "",
+          "status": "❌"
+        },
+        "evidence_url": "https://www.b4b.co.uk/news/the-complete-guide-to-linkedin-marketing-strategy-content-ads-and-roi/",
+        "target_url": null,
+        "action": "הכן 2 טיוטות carousel (8 שקפים, PDF native) מפרופיל מנהל בכיר — פורמט: נתון אמיתי מהפקה + שאלה לקהל CMO/HR. כל פוסט ממתין לאישור מפורש. אל תפרסם מדף חברה בלבד — פרופיל אישי מניב reach גדול פי 5-10.",
+        "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+        "channel": "linkedin",
+        "status": "candidate",
+        "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
+      },
+      {
+        "category": "gated",
+        "priority": "P2",
+        "action_key": "tiktok-behind-scenes",
+        "owner": "executor drafts; Alon approves",
+        "success_metric": "נוכחות סושיאל (רצפה): בסיס 38.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+        "evidence": {
+          "source": "scorecard",
+          "metric": "נוכחות סושיאל (רצפה)",
+          "value": 38.0,
+          "target": 5,
+          "unit": "",
+          "status": "✅"
+        },
+        "evidence_url": null,
+        "target_url": null,
+        "action": "הכן 3 קליפים 'מאחורי הקלעים' (60 שניות, vertical, ללא תסריט) מהפקה אמיתית — פרסם ב-TikTok ושתף ב-Instagram Reels. כל קליפ ממתין לאישור מפורש. ללא פרסום TikTok אין נתוני בסיס לערוץ.",
+        "channel": "tiktok",
+        "status": "candidate",
+        "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+        "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
+      }
+    ],
+    "follower_growth_plan": [],
+    "leads_actions": [
+      "טיוטת הנחיית ייחוס המקורות כבר הוכנה וממתינה לבדיקה. טרם הופצה; אין ליצור אותה מחדש.",
+      "בדוק את המקור של רשומות Web, Advertisement ו-Other מול ראיה מתועדת. שינוי תווית מקור אינו מוסיף ליד לספירה הכוללת.",
+      "הבחן בין Google Organic לתנועה ממומנת באמצעות פרטי הפנייה והייחוס. תשובה כללית ״מצאתי בגוגל״ אינה מספיקה לסיווג כאורגני.",
+      "עקוב אחרי הפניות הקיימות ותעד את שלב הטיפול. אין לשנות רשומות CRM או להפיץ הנחיות ללא ההרשאה המתאימה."
+    ],
+    "verified_source_urls": [],
+    "narrative_source": "deterministic_scorecard",
+    "deliverables": [
+      {
+        "action_key": "salesforce-attribution-fix",
+        "status": "draft_ready",
+        "path": "Uproduction Operations/Marketing-Council/verification-2026-09-13/lead-source-guidance.md",
+        "source_report_date": "2026-09-13",
+        "distributed": false,
+        "crm_modified": false
+      }
+    ],
+    "evidence_notes": [
+      "אין בנתונים בסיס לתחזית עוקבים או לתוספת מובטחת של קליקים ולידים. צעדי צמיחה הם ניסויים למדידה.",
+      "המלצות לשינוי אתר חייבות להפנות לפער מתועד שטרם טופל ולכבד את מועד השינוי האחרון.",
+      "טענות על אלגוריתמים, שעות מועדפות ובנצ׳מרקים דורשות מקור מאומת; יעילותן עבור UPE דורשת ניסוי.",
+      "ייחוס מקור הליד מציג חלק מסך הלידים. שיעור המרה ורווחיות ערוץ אינם ידועים ללא נתוני תנועה והמרות תואמים; Web אינו בהכרח Google Organic.",
+      "נתוני GSC מתארים חשיפות של האתר בתקופה שנמדדה, ולא נפח חיפושים חודשי בשוק."
+    ],
+    "withheld_advice": [
+      {
+        "action_key": "youtube-seo-videos",
+        "reason": "site_evidence"
+      },
+      {
+        "action_key": null,
+        "reason": "benchmark"
+      }
+    ],
+    "directive_save_status": "saved"
+  },
+  "applied_directives": [
+    {
+      "category": "safe_auto",
+      "action": "ניסוי hashtag ותזמון ב-LinkedIn: בחן פוסטים עם hashtag ממוקד (#MICE #הפקתאירועים #incentivetravel) בשעות 08:00-10:00 שלישי-חמישי, ומדוד ER ו-reach לעומת פוסטים ללא hashtag — 4 שבועות, 8 פוסטים לכל קבוצה.",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "linkedin",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 38.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 38.0; יעד המדד 5. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "ניסוי תוכן YouTube: הכן סקריפט לשאלת קונה עם ביקוש GSC מוכח — 'מה כולל השירות של חברת הפקה מקצה לקצה?' (pos 2.8, 18 impressions) — פורמט talking-head 5-7 דקות, תיאור 300+ מילים, timestamp, קישור לדף שירות רלוונטי. פרסום ממתין לאישור.",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "youtube",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "קליקים אורגניים/שבוע",
+        "value": 48,
+        "target": 300,
+        "unit": "",
+        "status": "❌"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "קליקים אורגניים/שבוע: בסיס 48; יעד המדד 300. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "ניסוי Instagram: סדרת 'יעד אחד בשקף' (carousel 5 שקפים, עברית) — בחן אם reach>400 בפוסט בודד (לעומת ממוצע 28 הנוכחי) ב-3 פוסטים רצופים לפני הרחבה.",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "instagram",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 38.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 38.0; יעד המדד 5. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "הכן רשימת מונחי GSC עם pos 4-15 ו-impressions>100 (גיבוש pos.3/652 impressions, אירועים לחברות pos.19.5/922 impressions) ותעד עבור כל אחד: האם קיים דף ממוקד, האם update_required=true, ומהו cooldown status — פלט לטבלה לאישור לפני כל עדכון דף.",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "google_organic_geo",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "מונחי מעקב ב-Top-3",
+        "value": 0,
+        "target": 3,
+        "unit": "",
+        "status": "❌"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות."
+    }
+  ],
+  "cadence": {
+    "facebook": {
+      "max_posts_per_week": 2,
+      "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+    },
+    "instagram": {
+      "max_posts_per_week": 5,
+      "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+    },
+    "linkedin": {
+      "max_posts_per_week": 4,
+      "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+    },
+    "tiktok": {
+      "max_posts_per_week": 3,
+      "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+    },
+    "youtube": {
+      "max_posts_per_week": 1,
+      "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
+    }
+  },
+  "email_requested": true
+}

@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "scores": {
-    "instagram": 42,
-    "facebook": 38,
+    "instagram": 55,
+    "facebook": 42,
     "tiktok": 10,
-    "linkedin": 61,
-    "youtube": 18,
+    "linkedin": 70,
+    "youtube": 20,
     "google_organic_geo": 22,
-    "overall": 55
+    "overall": 58
   },
   "recommendations": [
     {
       "category": "gated",
       "priority": "P0",
       "action_key": "salesforce-attribution-fix",
-      "owner": "מנהל תפעול / Alon מאשר",
+      "owner": "executor drafts; Alon approves",
       "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
@@ -26,7 +26,7 @@
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הפץ את טיוטת הנחיית ייחוס Salesforce הקיימת (deliverable: lead-source-guidance.md, status: draft_ready, לא הופצה) — קבע כלל: כל רשומה עם מקור 'Other' או ריק חייבת בדיקת GA4 referrer + UTM לפני שמירה; שינוי תווית לא מוסיף לידים לספירה",
+      "action": "הפץ את lead-source-guidance.md הקיים (status: draft_ready, לא הופץ) לכל מי שנוגע ב-CRM. הגדר כלל: רשומות 'Other' ו-(none) חייבות אימות referrer+UTM ב-GA4/GSC לפני שמירה. אין ליצור מסמך חדש — הטיוטה קיימת.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "channel": "leads",
       "status": "candidate",
@@ -34,9 +34,9 @@
     },
     {
       "category": "gated",
-      "priority": "P1",
-      "action_key": "linkedin-executive-posting",
-      "owner": "מנהל תוכן מכין טיוטות; Alon / מנכ\"ל מאשר ופורסם מפרופיל אישי",
+      "priority": "P0",
+      "action_key": "top3-keyword-ranking-push",
+      "owner": "executor drafts; Alon approves",
       "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
@@ -46,9 +46,31 @@
         "unit": "",
         "status": "❌"
       },
-      "evidence_url": "https://www.overthetopseo.com/linkedin-marketing-b2b-lead-generation-2026-2/",
+      "evidence_url": null,
+      "target_url": "https://upe.co.il/הפקות-אירועים-לחברות/",
+      "action": "בדוק אם דף /הפקות-אירועים-לחברות/ (cooldown עד 2026-12-13, מוצא מ-cooldown בתאריך זה) מכיל update_required פתוח ומתועד לאחר המועד. אם כן — הכן טיוטת עדכון ממוקד: תשובה-ראשית בפסקה הראשונה, FAQ תואם כוונת קנייה עבור מונח 'אירועים לחברות' (pos 19.5, 922 impressions). אל תשכתב ללא issue מתועד.",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "channel": "google_organic_geo",
+      "status": "candidate",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
+    },
+    {
+      "category": "gated",
+      "priority": "P1",
+      "action_key": "linkedin-executive-posting",
+      "owner": "executor drafts; Alon approves",
+      "success_metric": "קליקים אורגניים/שבוע: בסיס 48; יעד המדד 300. יש להשוות תקופות תואמות.",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "קליקים אורגניים/שבוע",
+        "value": 48,
+        "target": 300,
+        "unit": "",
+        "status": "❌"
+      },
+      "evidence_url": "https://www.b4b.co.uk/news/the-complete-guide-to-linkedin-marketing-strategy-content-ads-and-roi/",
       "target_url": null,
-      "action": "הכן טיוטות פוסט case-study מפרופיל המנכ\"ל — פורמט carousel 8-10 שקפים עם נתון ממשי מהפקה אמיתית + שאלה לקהל; קישור לדף שירות רק בתגובה ראשונה; כל פוסט ממתין לאישור מפורש. אל תפרסם מדף החברה בלבד — פרופיל אישי מקבל reach גבוה פי 5-10",
+      "action": "הכן 2 טיוטות carousel (8 שקפים, PDF native) מפרופיל מנהל בכיר — פורמט: נתון אמיתי מהפקה + שאלה לקהל CMO/HR. כל פוסט ממתין לאישור מפורש. אל תפרסם מדף חברה בלבד — פרופיל אישי מניב reach גדול פי 5-10.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "channel": "linkedin",
       "status": "candidate",
@@ -58,22 +80,22 @@
       "category": "gated",
       "priority": "P2",
       "action_key": "tiktok-behind-scenes",
-      "owner": "צלם/עורך; Alon מאשר כל קליפ לפני פרסום",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 41.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+      "owner": "executor drafts; Alon approves",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 38.0; יעד המדד 5. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
-        "value": 41.0,
+        "value": 38.0,
         "target": 5,
         "unit": "",
         "status": "✅"
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הפעל initiative dc82116b: 3 קליפים 'מאחורי הקלעים' (60 שניות, vertical, ללא תסריט) מהפקה אמיתית — פרסם ב-TikTok ושתף ב-Instagram Reels. כל קליפ ממתין לאישור מפורש. אל תפרסם ב-TikTok ו-Reels בו-זמנית ללא בדיקת ביצועים ראשונה",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "action": "הכן 3 קליפים 'מאחורי הקלעים' (60 שניות, vertical, ללא תסריט) מהפקה אמיתית — פרסם ב-TikTok ושתף ב-Instagram Reels. כל קליפ ממתין לאישור מפורש. ללא פרסום TikTok אין נתוני בסיס לערוץ.",
       "channel": "tiktok",
       "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
     }
   ],
