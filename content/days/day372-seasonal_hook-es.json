@@ -1,0 +1,31 @@
+{
+  "day": 372,
+  "category": "seasonal_hook",
+  "language": "es",
+  "date": "",
+  "weekday": "",
+  "theme": "Year-End Planning Window: Book Before the Rush",
+  "linkedin": {
+    "profile": "Uproduction Events (Company Page)",
+    "text": "Un patrón que vemos año tras año: los eventos de Q1 que realmente funcionan — el destino correcto, la logística ajustada, la experiencia que el equipo recuerda — se planificaron antes de que diciembre absorbiera toda la atención. Con más de 1.500 eventos entregados en más de 130 destinos, sabemos que la diferencia entre un evento bueno y uno extraordinario suele estar en cuándo empieza la conversación. Si tenés una convención, un viaje de incentivo o un retiro corporativo en el radar para Q1, este es el momento. ¿Qué estás planeando?"
+  },
+  "instagram": {
+    "profile": "@uproductionevents",
+    "text": "Los grupos que viajaron exactamente adonde querían en Q1 no esperaron a enero para preguntar. Si hay un evento corporativo en tu horizonte, la ventana de planificación está abierta hoy. Escribinos por DM y lo armamos juntos. 📩"
+  },
+  "facebook": {
+    "profile": "Uproduction Events (Page)",
+    "text": "Cada fin de año pasa lo mismo: los equipos de RR.HH. y marketing corren para cerrar venues y fechas para eventos del primer trimestre, y terminan cediendo en algo. Los que no lo viven así ya están planificando. Si tenés un congreso, viaje de incentivo o kickoff de empresa para los primeros meses del año, el momento de actuar es ahora. ¿Qué evento tenés en mente para el Q1?"
+  },
+  "image_file": "content/images/d151_real.jpg",
+  "image_source": "real_archive_reused",
+  "image_credit": "📷 Un fotograma real de una producción de Uproduction",
+  "brand": {
+    "colors": [
+      "#1C1C1C",
+      "#FBCE0A"
+    ],
+    "font": "Comfortaa",
+    "logo": "uproduction_official_logo.png"
+  }
+}

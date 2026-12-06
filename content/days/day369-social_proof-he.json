@@ -1,0 +1,31 @@
+{
+  "day": 369,
+  "category": "social_proof",
+  "language": "he",
+  "date": "",
+  "weekday": "",
+  "theme": "The Room That Keeps Coming Back",
+  "linkedin": {
+    "profile": "Uproduction Events (Company Page)",
+    "text": "יש מדד שלא מופיע באף דשבורד: כמה לקוחות חוזרים לאירוע הבא בלי שפנינו אליהם. חלק משמעותי מהלוח שנה שלנו ב-Uproduction Events הוא מנהלי HR ומכירות שכבר עשו איתנו אירוע אחד — ופשוט ממשיכים. לא מתוך אינרציה, אלא כי הם הרגישו את ההבדל בין ספק לוגיסטי לשותף הפקה. אם אתם בפתחו של כנס, טיול תגמול או כנס מכירות, ורוצים להבין מה אותו הבדל אומר בפועל — שלחו לי הודעה."
+  },
+  "instagram": {
+    "profile": "@uproductionevents",
+    "text": "כשמנהלת משאבי אנוש כותבת 'אנחנו רוצים לחזור על זה, אותה צוות, יעד אחר' — זה הסימן שמשהו עבד באמת. יותר מ-25,000 משתתפים אחרי, ועדיין זו ההודעה הכי טובה שיש. הצוות שלכם כבר שואל על הפעם הבאה? 🙋 #הפקתאירועים #גיבושחברה #incentivetravel #אירועיםלחברות #MICE #טיולמתגמל #הפקה"
+  },
+  "facebook": {
+    "profile": "Uproduction Events (Page)",
+    "text": "ההודעה שהכי שמחים לקבל בבוקר שאחרי האירוע היא לא 'היה מושלם'. היא 'מתי מתחילים לתכנן את הבא?' אחרי יותר מ-1,500 אירועים ב-130+ יעדים, זה עדיין לא מאבד טעם. מה היה האירוע האחרון שאנשים אצלכם עדיין מדברים עליו? 👇"
+  },
+  "image_file": "content/images/d148_real.jpg",
+  "image_source": "real_archive_reused",
+  "image_credit": "📷 פריים אמיתי מהפקה של Uproduction",
+  "brand": {
+    "colors": [
+      "#1C1C1C",
+      "#FBCE0A"
+    ],
+    "font": "Comfortaa",
+    "logo": "uproduction_official_logo.png"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "day": 369,
+  "category": "social_proof",
+  "language": "es",
+  "date": "",
+  "weekday": "",
+  "theme": "The Room That Keeps Coming Back",
+  "linkedin": {
+    "profile": "Uproduction Events (Company Page)",
+    "text": "Hay un número que no aparece en ningún informe de ROI pero que lo dice todo: cuántos clientes vuelven a contratarte sin que tú los hayas buscado. En Uproduction Events, una parte significativa de nuestra agenda viene de líderes de RRHH y ventas que ya produjeron un evento con nosotros y regresan para el siguiente. No porque estén obligados — sino porque la diferencia entre un proveedor logístico y un socio de producción se sintió en la sala. Si estás planificando una conferencia, un viaje de incentivo o un retiro corporativo y quieres entender qué implica ese nivel de ejecución, escríbeme por privado."
+  },
+  "instagram": {
+    "profile": "@uproductionevents",
+    "text": "'Queremos repetirlo — mismo equipo, destino nuevo.' Ese mensaje es el que nos hace saber que algo funcionó de verdad. Con más de 25,000 participantes en nuestra historia, los eventos que dejan huella no son los más caros: son los mejor producidos. ¿Tu equipo ya está preguntando por el próximo? 🙋 #EventosCorporativos #IncentiveTravel #ProducciónDeEventos #MICE #ViajesDeIncentivo #EventosB2B #TeamBuilding"
+  },
+  "facebook": {
+    "profile": "Uproduction Events (Page)",
+    "text": "El mejor indicador de que un evento salió bien no es el aplauso al final. Es el mensaje de WhatsApp del lunes siguiente: 'Queremos repetirlo.' Llevamos más de 1,500 eventos en más de 130 destinos, y ese mensaje sigue siendo el que más nos gusta recibir. ¿Cuál fue el último evento de tu empresa del que todavía habla la gente? Cuéntanos abajo."
+  },
+  "image_file": "content/images/d148_real.jpg",
+  "image_source": "real_archive_reused",
+  "image_credit": "📷 Un fotograma real de una producción de Uproduction",
+  "brand": {
+    "colors": [
+      "#1C1C1C",
+      "#FBCE0A"
+    ],
+    "font": "Comfortaa",
+    "logo": "uproduction_official_logo.png"
+  }
+}

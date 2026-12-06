@@ -1,0 +1,31 @@
+{
+  "day": 369,
+  "category": "social_proof",
+  "language": "en",
+  "date": "",
+  "weekday": "",
+  "theme": "The Room That Keeps Coming Back",
+  "linkedin": {
+    "profile": "Uproduction Events (Company Page)",
+    "text": "The metric our team tracks that doesn't appear on any dashboard: repeat bookings from the same HR or sales leader, two or three events in. Not because it's in a contract — because the last one worked. Across 1,500+ events and 130+ destinations, the clients who come back are the ones who felt the difference between a logistics vendor and a production partner. If you're evaluating providers for your next conference, incentive trip or company retreat, I'd rather show you what that looks like than describe it. DM me."
+  },
+  "instagram": {
+    "profile": "@uproductionevents",
+    "text": "'We want to do it again.' That's the message we love waking up to. When 25,000+ participants later and the ask is still 'same crew, new destination' — you know something landed. Drop a 🙋 if your team is already asking about the next one. #EventProduction #IncentiveTravel #CorporateEvents #TeamRetreat #MICE #EventPlanner #B2BEvents #GlobalEvents"
+  },
+  "facebook": {
+    "profile": "Uproduction Events (Page)",
+    "text": "The best compliment we ever get isn't a five-star review. It's the email that starts with: 'We want to do it again — same team, different destination.' After 1,500+ events across 130+ destinations, that email never gets old. What made your last company event worth repeating? Tell us in the comments."
+  },
+  "image_file": "content/images/d148_real.jpg",
+  "image_source": "real_archive_reused",
+  "image_credit": "📷 A real frame from a Uproduction production",
+  "brand": {
+    "colors": [
+      "#1C1C1C",
+      "#FBCE0A"
+    ],
+    "font": "Comfortaa",
+    "logo": "uproduction_official_logo.png"
+  }
+}
