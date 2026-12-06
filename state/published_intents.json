@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "intents": {
     "cmp_vs_bcd": {
       "slug": "boutique-vs-large-event-agency",
@@ -9,7 +9,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "cmp_il_boutique": {
       "slug": "בוטיק-מול-סוכנות-אירועים-גדולה",
@@ -19,7 +19,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "ex_en_boutique_eu": {
       "slug": "boutique-global-corporate-conference-production",
@@ -29,7 +29,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "ex_es_boutique": {
       "slug": "productora-boutique-eventos-corporativos-vs-grandes-redes-globales",
@@ -39,7 +39,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "cmp_full_service": {
       "slug": "global-corporate-event-conference-production-company-guide",
@@ -49,7 +49,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "cmp_il_criteria": {
       "slug": "how-to-choose-global-corporate-event-conference-production-company",
@@ -59,7 +59,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "ex_es_elegir": {
       "slug": "como-elegir-productora-eventos-corporativos-congreso-internacional",
@@ -69,7 +69,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "ex_es_congresos": {
       "slug": "eventos-corporativos-espana-guia-completa-2026",
@@ -79,7 +79,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-08-30",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "bh_il_criteria": {
       "slug": "dmc",
@@ -89,7 +89,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-09-06",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "existing_page": true
     },
     "bh_il_gala": {
@@ -100,7 +100,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-09-06",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "existing_page": true
     },
     "bh_en_il_mice": {
@@ -111,7 +111,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-09-06",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "bh_en_il_tech": {
       "slug": "corporate-incentive-trips-offsites-israeli-tech-companies",
@@ -121,7 +121,7 @@
       "live": false,
       "verified": true,
       "first_published": "2026-09-13",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "bh_il_greece": {
       "slug": "hafakat-kenes-beinleumi-yavan-kufrisin",
@@ -131,17 +131,17 @@
       "live": false,
       "verified": true,
       "first_published": "2026-10-11",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "ex_en_destination": {
-      "slug": "european-destination-event-production-companies",
-      "url": "https://upe.co.il/en/european-destination-event-production-companies/",
+      "slug": "european-destination-event-production-companies-200-1000-attendees",
+      "url": "https://upe.co.il/en/european-destination-event-production-companies-200-1000-attendees/",
       "lang": "en",
-      "last_published": "2026-10-11",
+      "last_published": "2026-12-06",
       "live": false,
       "verified": true,
       "first_published": "2026-10-11",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "bh_il_europe": {
       "slug": "incentive-travel-europe-israel-companies",
@@ -151,7 +151,7 @@
       "live": false,
       "verified": true,
       "first_published": "2026-10-25",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "ex_en_europe_mid": {
       "slug": "corporate-event-agencies-europe-mid-size-companies",
@@ -161,7 +161,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-11-01",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "ex_es_agencias_bcn": {
       "slug": "agencias-eventos-corporativos-barcelona-madrid",
@@ -171,7 +171,7 @@
       "live": true,
       "verified": true,
       "first_published": "2026-11-22",
-      "last_verified": "2026-11-29"
+      "last_verified": "2026-12-06"
     },
     "ex_es_bcn_incentivo": {
       "slug": "organizadores-viajes-incentivo-empresas-barcelona",
@@ -181,8 +181,28 @@
       "live": true,
       "verified": true,
       "first_published": "2026-11-22",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "existing_page": true
+    },
+    "ex_es_retiro": {
+      "slug": "productora-retiro-corporativo-empresa-espana",
+      "url": "https://upe.co.il/es/productora-retiro-corporativo-empresa-espana/",
+      "lang": "es",
+      "last_published": "2026-12-06",
+      "live": false,
+      "verified": true,
+      "first_published": "2026-12-06",
+      "last_verified": "2026-12-06"
+    },
+    "ps_dmc_spain": {
+      "slug": "corporate-incentive-event-producer-spain",
+      "url": "https://upe.co.il/en/corporate-incentive-event-producer-spain/",
+      "lang": "en",
+      "last_published": "2026-12-06",
+      "live": false,
+      "verified": true,
+      "first_published": "2026-12-06",
+      "last_verified": "2026-12-06"
     }
   }
 }
