@@ -1,61 +1,44 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי hashtag ותזמון ב-LinkedIn: בחן פוסטים עם hashtag ממוקד (#MICE #הפקתאירועים #incentivetravel) בשעות 08:00-10:00 שלישי-חמישי, ומדוד ER ו-reach לעומת פוסטים ללא hashtag — 4 שבועות, 8 פוסטים לכל קבוצה.",
+      "action": "ניסוי LinkedIn carousel: הכן 2 טיוטות carousel (8 שקפים) מנקודת מבט מנהל — פורמט 'בעיה → ראיה מהשטח → מסגרת' — ללא קישור חיצוני בגוף הפוסט (הקישור בתגובה ראשונה)",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "linkedin",
       "evidence": {
         "source": "scorecard",
-        "metric": "נוכחות סושיאל (רצפה)",
-        "value": 38.0,
-        "target": 5,
-        "unit": "",
-        "status": "✅"
-      },
-      "status": "candidate",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 38.0; יעד המדד 5. יש להשוות תקופות תואמות."
-    },
-    {
-      "category": "safe_auto",
-      "action": "ניסוי תוכן YouTube: הכן סקריפט לשאלת קונה עם ביקוש GSC מוכח — 'מה כולל השירות של חברת הפקה מקצה לקצה?' (pos 2.8, 18 impressions) — פורמט talking-head 5-7 דקות, תיאור 300+ מילים, timestamp, קישור לדף שירות רלוונטי. פרסום ממתין לאישור.",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "youtube",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "קליקים אורגניים/שבוע",
-        "value": 48,
-        "target": 300,
+        "metric": "מונחי מעקב ב-Top-3",
+        "value": 0,
+        "target": 3,
         "unit": "",
         "status": "❌"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "קליקים אורגניים/שבוע: בסיס 48; יעד המדד 300. יש להשוות תקופות תואמות."
+      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות."
     },
     {
       "category": "safe_auto",
-      "action": "ניסוי Instagram: סדרת 'יעד אחד בשקף' (carousel 5 שקפים, עברית) — בחן אם reach>400 בפוסט בודד (לעומת ממוצע 28 הנוכחי) ב-3 פוסטים רצופים לפני הרחבה.",
+      "action": "ניסוי hashtag עברי: שימוש ב-3-5 תגיות ספציפיות (#הפקתאירועים #MICE_Israel #טיולתמריץ) במקום תגיות גנריות — מדוד reach לפי פוסט ב-14 ימים",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "instagram",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
-        "value": 38.0,
+        "value": 45.0,
         "target": 5,
         "unit": "",
         "status": "✅"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 38.0; יעד המדד 5. יש להשוות תקופות תואמות."
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 45.0; יעד המדד 5. יש להשוות תקופות תואמות."
     },
     {
       "category": "safe_auto",
-      "action": "הכן רשימת מונחי GSC עם pos 4-15 ו-impressions>100 (גיבוש pos.3/652 impressions, אירועים לחברות pos.19.5/922 impressions) ותעד עבור כל אחד: האם קיים דף ממוקד, האם update_required=true, ומהו cooldown status — פלט לטבלה לאישור לפני כל עדכון דף.",
+      "action": "מעקב GSC: תעד את שאילתות ה-opportunity (גיבוש pos.3, אירועים לחברות pos.19.5, event engagement tips pos.18.8) ב-tracked_keyword_list כדי שימדדו ב-Top-3 בסקר הבא",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "google_organic_geo",
       "evidence": {
@@ -77,11 +60,11 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "instagram": {
-      "max_posts_per_week": 5,
+      "max_posts_per_week": 7,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
-      "max_posts_per_week": 4,
+      "max_posts_per_week": 3,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "tiktok": {
@@ -89,7 +72,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "youtube": {
-      "max_posts_per_week": 1,
+      "max_posts_per_week": 2,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     }
   },
