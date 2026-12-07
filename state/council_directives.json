@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי LinkedIn carousel: הכן 2 טיוטות carousel (8 שקפים) מנקודת מבט מנהל — פורמט 'בעיה → ראיה מהשטח → מסגרת' — ללא קישור חיצוני בגוף הפוסט (הקישור בתגובה ראשונה)",
+      "action": "ניסוי קידום-תוכן LinkedIn: carousel מהמנהלים (8-10 שקפים) על שאלות קונים עבריות — 'מה כולל השירות מקצה לקצה?' ו-'כמה עולה הפקת כנס?' — ללא קישור חיצוני בגוף הפוסט; קישור בתגובה ראשונה",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "linkedin",
       "evidence": {
@@ -21,26 +21,9 @@
     },
     {
       "category": "safe_auto",
-      "action": "ניסוי hashtag עברי: שימוש ב-3-5 תגיות ספציפיות (#הפקתאירועים #MICE_Israel #טיולתמריץ) במקום תגיות גנריות — מדוד reach לפי פוסט ב-14 ימים",
+      "action": "ניסוי hashtag LinkedIn: הצע 3-5 תגיות ממוקדות בעברית (#הפקתאירועים #כנסיםעסקיים #טיולתמריץ) במקום 10+ תגיות גנריות, ועקוב אחר dwell-time ב-16 פוסטים הקיימים לעומת פוסטים עתידיים",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "instagram",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "נוכחות סושיאל (רצפה)",
-        "value": 45.0,
-        "target": 5,
-        "unit": "",
-        "status": "✅"
-      },
-      "status": "candidate",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 45.0; יעד המדד 5. יש להשוות תקופות תואמות."
-    },
-    {
-      "category": "safe_auto",
-      "action": "מעקב GSC: תעד את שאילתות ה-opportunity (גיבוש pos.3, אירועים לחברות pos.19.5, event engagement tips pos.18.8) ב-tracked_keyword_list כדי שימדדו ב-Top-3 בסקר הבא",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "google_organic_geo",
+      "channel": "linkedin",
       "evidence": {
         "source": "scorecard",
         "metric": "מונחי מעקב ב-Top-3",
@@ -52,6 +35,23 @@
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "ניסוי תוכן Instagram: זיהוי הפוסט הטוב ביותר (5 יעדים לאירוע חברה, 242 impressions) כתבנית — הצע 2 פוסטים דומים בפורמט 'שקף אחד-יעד אחד' עם תשובה עסקית ברורה; מדד: impressions לפוסט",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "instagram",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 41.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 41.0; יעד המדד 5. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
@@ -60,11 +60,11 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "instagram": {
-      "max_posts_per_week": 7,
+      "max_posts_per_week": 5,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
-      "max_posts_per_week": 3,
+      "max_posts_per_week": 4,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "tiktok": {
@@ -72,7 +72,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "youtube": {
-      "max_posts_per_week": 2,
+      "max_posts_per_week": 1,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     }
   },
