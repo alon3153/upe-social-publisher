@@ -102,8 +102,30 @@ def _fetch(url):
         return r.status
 
 
-def verify(today=None, path=None, opener=None):
-    """Re-check every recorded URL. Returns (live, dead, unknown) intent-key lists."""
+def _final_url(url):
+    """The URL a GET lands on after redirects, path decoded (Hebrew slugs stay readable)."""
+    from urllib.parse import unquote, urlsplit, urlunsplit
+    req = urllib.request.Request(_encode(url), headers={"User-Agent": UA}, method="GET")
+    with urllib.request.urlopen(req, timeout=30) as r:
+        parts = urlsplit(r.geturl())
+    return urlunsplit((parts.scheme, parts.netloc, unquote(parts.path), "", ""))
+
+
+def _same_page(a, b):
+    from urllib.parse import unquote, urlsplit
+    pa, pb = urlsplit(a), urlsplit(b)
+    return (pa.hostname, unquote(pa.path).rstrip("/")) == (pb.hostname, unquote(pb.path).rstrip("/"))
+
+
+def verify(today=None, path=None, opener=None, resolver=None):
+    """Re-check every recorded URL. Returns (live, dead, unknown) intent-key lists.
+
+    A 301/308 used to count as "live" under the OLD slug, so the recommender kept
+    asking for an audit of a redirect while the canonical page sat in its 28-day
+    cooldown (02.12.2026: /how-to-choose-global-... -> /choosing-global-...).
+    A live entry is now re-pointed at the URL it actually resolves to."""
+    if resolver is None and opener is None:
+        resolver = _final_url
     today = today or datetime.date.today().isoformat()
     data = load(path)
     live, dead, unknown = [], [], []
@@ -117,6 +139,15 @@ def verify(today=None, path=None, opener=None):
             unknown.append(intent)
             continue
         entry["live"] = st == "live"
+        if entry["live"] and resolver:
+            try:
+                final = resolver(url)
+            except Exception:
+                final = None
+            if final and not _same_page(final, url):
+                entry["redirected_from"] = url
+                entry["url"] = final
+                entry["slug"] = final.rstrip("/").rsplit("/", 1)[-1]
         entry["verified"] = True
         entry["last_verified"] = today
         (live if entry["live"] else dead).append(intent)

@@ -26,7 +26,14 @@
       ],
       "evaluation_not_before": "2026-11-29",
       "change_evidence": "Merged PR228 on November1, commit 7530030adbe451d4125670e5eff27466410b867f. Hi-tech page has a new answer-first opening; conference and comparison pages have new cross-language internal links. Conservatively restart the SEO observation window for all four affected pages. Preserve prior windows as history; source drift is not zero traffic.",
-      "last_change_verified_at": "2026-11-04"
+      "last_change_verified_at": "2026-11-04",
+      "audit": {
+        "completed_at": "2026-12-02",
+        "update_required": true,
+        "evidence": "Live fetch 02.12.2026: 200, self-canonical, FAQPage+Service+Organization JSON-LD present. Gaps: (1) first paragraph under H1 is a 15-word tagline, not a standalone 40-60-word answer; (2) 6 of 11 H2s say 'ועידות חברה בחו״ל' instead of the page term 'הפקת כנסים' (plan 12.11 step 8, held — needs Alon's decision); (3) no visible author/last-updated and no dateModified in JSON-LD; (4) tracked HE keywords 'חברת הפקת כנסים בינלאומיים בוטיק' and 'חברת הפקה לכנסים לחברות הייטק' are not answered in the opening.",
+        "auditor": "claude-session 02.12.2026",
+        "decision_owner": "Alon"
+      }
     },
     {
       "url": "https://upe.co.il/נופש-חברה-בחול/",
@@ -121,7 +128,14 @@
       "source": "https://github.com/alon3153/uproduction-astro/commit/f7121740f6a67d12c414134fd9ce6dbb8ba0fb93",
       "evaluation_not_before": "2026-10-10",
       "change_evidence": "PR135 September12. Later since-2010 and headquarters corrections reviewed as factual wording fixes, with service intent unchanged.",
-      "last_change_verified_at": "2026-10-13"
+      "last_change_verified_at": "2026-10-13",
+      "audit": {
+        "completed_at": "2026-12-02",
+        "update_required": true,
+        "evidence": "Live fetch 02.12.2026: 200, self-canonical, FAQPage+Service+Organization JSON-LD present. Gaps: (1) first paragraph under H1 is a 16-word tagline, not a standalone answer to 'incentive travel / conference production company for tech companies'; (2) no visible author/last-updated and no dateModified in JSON-LD.",
+        "auditor": "claude-session 02.12.2026",
+        "decision_owner": "Alon"
+      }
     },
     {
       "url": "https://upe.co.il/בוטיק-מול-סוכנות-אירועים-גדולה/",
@@ -317,7 +331,14 @@
       ],
       "evaluation_not_before": "2026-11-08",
       "change_evidence": "PR202 October11 removed the six-continents offering claim. Conservatively reset for this scope correction, consistently with the comparison pages September28 review.",
-      "last_change_verified_at": "2026-10-13"
+      "last_change_verified_at": "2026-10-13",
+      "audit": {
+        "completed_at": "2026-12-02",
+        "update_required": true,
+        "evidence": "Live fetch 02.12.2026: 200, self-canonical, FAQPage+Service+Organization JSON-LD present. Comparison table present. Gaps: (1) first paragraph under H1 is a 13-word tagline, not a 40-60-word standalone answer to 'boutique corporate conference production company'; (2) no visible author/last-updated and no dateModified in JSON-LD.",
+        "auditor": "claude-session 02.12.2026",
+        "decision_owner": "Alon"
+      }
     },
     {
       "url": "https://upe.co.il/en/boutique-vs-large-event-agency/",
@@ -369,6 +390,21 @@
         "completed_at": "2026-09-13",
         "update_required": false,
         "evidence": "Live 200/self-canonical; 6 selection criteria, budget/destination/team, boutique-vs-network section and 6 valid FAQPage questions verified 2026-09-13. Content matches master 97a820e 2026-07-30."
+      }
+    },
+    {
+      "url": "https://upe.co.il/en/israel-mice-event-production-agencies/",
+      "source": "live audit 02.12.2026",
+      "last_changed": "2026-09-06",
+      "intents": [
+        "bh_en_il_mice"
+      ],
+      "audit": {
+        "completed_at": "2026-12-02",
+        "update_required": true,
+        "evidence": "Live fetch 02.12.2026: 200, self-canonical, BlogPosting+FAQPage JSON-LD. 12 agencies listed as H3s, UPE 12th (no self-ranking - keep). Gaps: (1) opening paragraph is methodology, not an answer; (2) no comparison table (agency / base / specialty / international reach) - list is prose only; (3) dateModified 2026-09-06, no visible updated date; (4) 1,325 words, thinnest of the five audited pages.",
+        "auditor": "claude-session 02.12.2026",
+        "decision_owner": "Alon"
       }
     }
   ],
