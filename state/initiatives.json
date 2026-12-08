@@ -18964,7 +18964,7 @@
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "linkedin-executive-posting",
     "owner": "executor drafts; Alon approves",
-    "success_metric": "קליקים אורגניים/שבוע: בסיס 48; יעד המדד 300. יש להשוות תקופות תואמות.",
+    "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
@@ -19026,12 +19026,12 @@
     "created": "2026-09-30",
     "updated": "2026-10-06",
     "kind": "recommendation",
-    "priority": "P1",
+    "priority": "P2",
     "channel": "tiktok",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "tiktok-behind-scenes",
     "owner": "executor drafts; Alon approves",
-    "success_metric": "נוכחות סושיאל (רצפה): בסיס 41.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+    "success_metric": "נוכחות סושיאל (רצפה): בסיס 43.0; יעד המדד 5. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
