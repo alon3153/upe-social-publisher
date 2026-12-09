@@ -1,0 +1,1448 @@
+{
+  "generated_at": "2026-12-09T05:39:31",
+  "period_days": 7,
+  "period_start": "2026-12-02T05:39:31",
+  "period_end": "2026-12-09T05:39:31",
+  "networks": {
+    "instagram": {
+      "posts": 12,
+      "impressions": 602,
+      "reach": 380,
+      "interactions": 1,
+      "engagement_rate_pct": 0.17,
+      "caveat": null,
+      "top": {
+        "url": "https://www.instagram.com/p/DgmnoSoIB89/",
+        "content": "כ־100 מנהלים. מירוץ במדבר. לילה אחד בים המלח.\n\nחטיבה של חברה גדולה ביקשה אוברנייט למנהלים ביולי, בים המלח. האילוץ ברור: חום. אז בנינו את היום סביב מירוץ קבוצתי ",
+        "impressions": 97,
+        "interactions": 0
+      },
+      "ok": true
+    },
+    "facebook": {
+      "posts": 8,
+      "impressions": 512,
+      "reach": 294,
+      "interactions": 30,
+      "engagement_rate_pct": 5.86,
+      "caveat": null,
+      "top": {
+        "url": null,
+        "content": "",
+        "impressions": 360,
+        "interactions": 30
+      },
+      "ok": true
+    },
+    "tiktok": {
+      "posts": 0,
+      "impressions": 0,
+      "reach": 0,
+      "interactions": 0,
+      "engagement_rate_pct": 0.0,
+      "top": null,
+      "ok": true
+    },
+    "linkedin": {
+      "posts": 19,
+      "impressions": 324,
+      "reach": null,
+      "interactions": 120,
+      "engagement_rate_pct": 37.04,
+      "caveat": null,
+      "top": {
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7533824921320394752",
+        "content": "",
+        "impressions": 37,
+        "interactions": 8
+      },
+      "ok": true
+    },
+    "youtube": {
+      "posts": 4,
+      "impressions": 70,
+      "reach": null,
+      "interactions": 0,
+      "engagement_rate_pct": 0.0,
+      "caveat": null,
+      "top": {
+        "url": null,
+        "content": "",
+        "impressions": 65,
+        "interactions": 0
+      },
+      "ok": true
+    }
+  },
+  "unavailable_networks": [],
+  "totals": {
+    "posts": 43,
+    "impressions": 1508,
+    "reach": 674,
+    "interactions": 151,
+    "engagement_rate_pct": 10.01
+  },
+  "leads": {
+    "ok": true,
+    "qualified_leads": 15,
+    "new_opportunities": 9,
+    "lead_object_count": 6,
+    "period_days": 30,
+    "source": "salesforce",
+    "definition": "new Opportunities + unconverted web Leads (form hand-raisers)",
+    "by_source": {
+      "Existing Customer": 4,
+      "Web": 5,
+      "Facebook": 3,
+      "Other": 2,
+      "Word of mouth": 1
+    },
+    "dominant_source": "Web",
+    "ambiguous_sources": [
+      "Other"
+    ],
+    "dominant_share_pct": 33,
+    "attribution_gap": true,
+    "attribution_note": "2/15 ברשומות מקור עמום או ברירת מחדל. אין לשייך אותן לערוץ דיגיטלי מסוים ללא ראיה ואין להסיק שיעור המרה מחלוקת המקורות."
+  },
+  "seo_geo": {
+    "generated_at": "2026-12-03",
+    "window_days": 28,
+    "gsc_status": "measured",
+    "sites": [
+      {
+        "site": "https://upe.co.il/",
+        "property": "https://upe.co.il/",
+        "page_prefix": null,
+        "windows": {
+          "current": {
+            "start": "2026-11-06",
+            "end": "2026-12-03",
+            "days": 28
+          },
+          "previous": {
+            "start": "2026-10-09",
+            "end": "2026-11-05",
+            "days": 28
+          },
+          "weekly": {
+            "start": "2026-11-27",
+            "end": "2026-12-03",
+            "days": 7
+          }
+        },
+        "clicks": 372,
+        "impressions": 68493,
+        "avg_position": 33.3,
+        "clicks_prev": 369,
+        "impressions_prev": 56435,
+        "clicks_7d": 48,
+        "impressions_7d": 12510,
+        "top3_terms": [
+          [
+            "גיבוש",
+            3.0,
+            652,
+            5
+          ],
+          [
+            "boutique event agency vs. large agency for a 300-person conference",
+            2.2,
+            108,
+            0
+          ],
+          [
+            "מה זה ערב גאלה",
+            1.3,
+            33,
+            0
+          ],
+          [
+            "אירועי חברה יצירתיים",
+            3.4,
+            29,
+            0
+          ],
+          [
+            "איזה מקום מתאים לארגן כנס בינלאומי עם משתתפים מארצות שונות?",
+            2.3,
+            24,
+            0
+          ],
+          [
+            "איך מודדים הצלחה של אירוע חברה?",
+            2.4,
+            23,
+            0
+          ],
+          [
+            "ערב גאלה פירוש",
+            1.7,
+            23,
+            0
+          ],
+          [
+            "מה כדאי לבדוק לפני שמזמינים חברת הפקה לאירוע חברה?",
+            1.1,
+            19,
+            0
+          ],
+          [
+            "מה כולל השירות של חברת הפקה \"מקצה לקצה\"?",
+            2.8,
+            18,
+            0
+          ],
+          [
+            "העסק שלי עוסק באירועים, איזה ביטוח עסק יכסה ביטולים?",
+            1.4,
+            14,
+            0
+          ],
+          [
+            "הפקת כנס במלון",
+            2.5,
+            13,
+            0
+          ],
+          [
+            "מה האפשרויות לאירוח תערוכה עסקית עם יותר מ-1000 משתתפים?",
+            3.2,
+            12,
+            0
+          ],
+          [
+            "כיצד בוחנים את רמת הניסיון של ספק בפרויקטי production?",
+            2.9,
+            10,
+            0
+          ]
+        ],
+        "top10_count": 68,
+        "top_opportunities": [
+          [
+            "אירועים לחברות",
+            19.5,
+            922
+          ],
+          [
+            "event engagement tips",
+            16.6,
+            696
+          ],
+          [
+            "event engagement strategies",
+            18.5,
+            436
+          ],
+          [
+            "event engagement strategy",
+            19.5,
+            360
+          ],
+          [
+            "אירועי השקה",
+            19.5,
+            330
+          ]
+        ],
+        "opportunity_pages": {
+          "אירועים לחברות": "https://upe.co.il/",
+          "event engagement tips": "https://upe.co.il/en/event-engagement-best-practices-effective-tips/",
+          "event engagement strategies": "https://upe.co.il/en/event-engagement-best-practices-effective-tips/",
+          "event engagement strategy": "https://upe.co.il/en/event-engagement-best-practices-effective-tips/",
+          "אירועי השקה": "https://upe.co.il/eruei-hashaka-guide/",
+          "אירוע השקה": "https://upe.co.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%90%D7%99%D7%A8%D7%95%D7%A2-%D7%94%D7%A9%D7%A7%D7%94-%D7%9E%D7%95%D7%A6%D7%9C%D7%97/",
+          "ערב גאלה": "https://upe.co.il/hafakat-erev-gala/",
+          "רעיונות לאירוע חברה": "https://upe.co.il/25-%D7%A8%D7%A2%D7%99%D7%95%D7%A0%D7%95%D7%AA-%D7%9C%D7%99%D7%95%D7%9D-%D7%92%D7%99%D7%91%D7%95%D7%A9-%D7%9C%D7%97%D7%91%D7%A8%D7%94/",
+          "טיולי חברה": "https://upe.co.il/%D7%98%D7%99%D7%95%D7%9C%D7%99-%D7%97%D7%91%D7%A8%D7%94/",
+          "השקת מוצר": "https://upe.co.il/hafakat-erua-hashakat-mutzar-technologi/"
+        }
+      }
+    ],
+    "gsc_segments": [
+      {
+        "site": "https://upe.co.il/es/",
+        "property": "https://upe.co.il/",
+        "page_prefix": "https://upe.co.il/es/",
+        "windows": {
+          "current": {
+            "start": "2026-11-06",
+            "end": "2026-12-03",
+            "days": 28
+          },
+          "previous": {
+            "start": "2026-10-09",
+            "end": "2026-11-05",
+            "days": 28
+          },
+          "weekly": {
+            "start": "2026-11-27",
+            "end": "2026-12-03",
+            "days": 7
+          }
+        },
+        "clicks": 14,
+        "impressions": 3269,
+        "avg_position": 29.2,
+        "clicks_prev": 21,
+        "impressions_prev": 3101,
+        "clicks_7d": 0,
+        "impressions_7d": 351,
+        "top3_terms": [],
+        "top10_count": 7,
+        "top_opportunities": [
+          [
+            "cuanto cuesta retiro corporativo",
+            9.6,
+            78
+          ],
+          [
+            "todo incluido retiro corporativo",
+            12.4,
+            70
+          ],
+          [
+            "eventos virtuales corporativos",
+            10.2,
+            56
+          ],
+          [
+            "retiro corporativo mediterraneo",
+            10.8,
+            52
+          ],
+          [
+            "2026 retiro corporativo",
+            14.9,
+            47
+          ]
+        ],
+        "opportunity_pages": {
+          "cuanto cuesta retiro corporativo": "https://upe.co.il/es/retiros-corporativos-espana-europa-guia-completa/",
+          "todo incluido retiro corporativo": "https://upe.co.il/es/retiros-corporativos-espana-europa-guia-completa/",
+          "eventos virtuales corporativos": "https://upe.co.il/es/eventos-corporativos-virtuales-hibridos-guia-completa/",
+          "retiro corporativo mediterraneo": "https://upe.co.il/es/retiros-corporativos-espana-europa-guia-completa/",
+          "2026 retiro corporativo": "https://upe.co.il/es/retiros-corporativos-espana-europa-guia-completa/",
+          "planificador de retiros de empresa ibiza": "https://upe.co.il/es/retiros-corporativos-espana-europa-guia-completa/",
+          "retiro corporativo de lujo": "https://upe.co.il/es/retiros-corporativos-espana-europa-guia-completa/",
+          "retiro de empresa 2026": "https://upe.co.il/es/retiros-corporativos-espana-europa-guia-completa/",
+          "retiro corporativo precio": "https://upe.co.il/es/retiros-corporativos-espana-europa-guia-completa/",
+          "actividades networking empresarial": "https://upe.co.il/es/eventos-networking-empresarial-guia-completa/"
+        }
+      },
+      {
+        "site": "https://upe.co.il/en/",
+        "property": "https://upe.co.il/",
+        "page_prefix": "https://upe.co.il/en/",
+        "windows": {
+          "current": {
+            "start": "2026-11-06",
+            "end": "2026-12-03",
+            "days": 28
+          },
+          "previous": {
+            "start": "2026-10-09",
+            "end": "2026-11-05",
+            "days": 28
+          },
+          "weekly": {
+            "start": "2026-11-27",
+            "end": "2026-12-03",
+            "days": 7
+          }
+        },
+        "clicks": 50,
+        "impressions": 13442,
+        "avg_position": 28.9,
+        "clicks_prev": 53,
+        "impressions_prev": 13275,
+        "clicks_7d": 9,
+        "impressions_7d": 2076,
+        "top3_terms": [
+          [
+            "boutique event agency vs. large agency for a 300-person conference",
+            2.2,
+            108,
+            0
+          ]
+        ],
+        "top10_count": 16,
+        "top_opportunities": [
+          [
+            "event engagement tips",
+            18.8,
+            735
+          ],
+          [
+            "event engagement strategies",
+            18.5,
+            436
+          ],
+          [
+            "event engagement strategy",
+            19.5,
+            360
+          ],
+          [
+            "uproduction",
+            3.8,
+            170
+          ],
+          [
+            "uproduction events",
+            4.8,
+            156
+          ]
+        ],
+        "opportunity_pages": {
+          "event engagement tips": "https://upe.co.il/en/event-engagement-best-practices-effective-tips/",
+          "event engagement strategies": "https://upe.co.il/en/event-engagement-best-practices-effective-tips/",
+          "event engagement strategy": "https://upe.co.il/en/event-engagement-best-practices-effective-tips/",
+          "uproduction": "https://upe.co.il/en/home/",
+          "uproduction events": "https://upe.co.il/en/home/",
+          "top incentive travel companies for corporate sales teams": "https://upe.co.il/en/best-incentive-travel-companies/",
+          "buy corporate retreat": "https://upe.co.il/en/corporate-retreats-company-getaways/",
+          "which experienced incentive travel planners handle group trips?": "https://upe.co.il/en/best-incentive-travel-companies/",
+          "how can i evaluate a venue's ability to support vendor logistics for an association gathering?": "https://upe.co.il/en/event-vendor-management-logistics/",
+          "which reliable planners specialize in corporate incentive travel?": "https://upe.co.il/en/best-incentive-travel-companies/"
+        }
+      }
+    ],
+    "weekly_clicks": 48,
+    "clicks_28d": 372,
+    "top3_keywords": 0,
+    "top10_keywords": 68,
+    "geo": {
+      "status": "ok",
+      "method": "perplexity-sonar-direct-citations-v2",
+      "cited": 4,
+      "total": 7,
+      "measured": 7,
+      "rate": 57.1,
+      "fact_accuracy": {
+        "method": "upe-attributed-stale-fact-patterns-v1",
+        "status": "no_detected_stale_claims",
+        "assessed_mentions": 3,
+        "observations_with_stale_claims": 0,
+        "stale_claims": []
+      },
+      "observations": [
+        {
+          "lang": "he",
+          "prompt": "מהי חברת הפקת האירועים העסקיים המומלצת בישראל לחברות גדולות?",
+          "status": "measured",
+          "cited": true,
+          "mentioned": true,
+          "citations": [
+            "https://everafterpro.co.il/content/top-israel-conference-production-companies",
+            "https://biz.me.app/category/event_planning_and_services",
+            "https://www.themarker.com/labels/2019-06-26/ty-article-labels/0000017f-f88d-d044-adff-fbfdbece0000",
+            "https://www.eitan-events.com/corporate-events",
+            "https://evento.plus/",
+            "https://upe.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/",
+            "https://pinchevents.co.il/",
+            "https://peruchi.com/big-production-companies/",
+            "https://upe.co.il/",
+            "https://dannymarx.com/corporate-events"
+          ],
+          "response_id": "resp_12aaf42f-ff4a-4dab-a9c3-45dd58225f20",
+          "answer": "לחברות גדולות בישראל, **פרוצ'י הפקות** היא מועמדת בולטת במיוחד: החברה מתמחה בהפקת כנסים, ועידות, נופשונים, ימי גיבוש, השקות והפקות רחבות־היקף, ועבדה עם מאות לקוחות ובהם חברות גדולות במשק.[3]\n\nעם זאת, הבחירה תלויה בסוג האירוע:\n\n- **אירועי חברה גדולים והפקות מקיפות בישראל:** פרוצ'י הפקות.[3]\n- **כנסים בינלאומיים, נסיעות תמריץ והפקה בחו״ל:** Uproduction Events, שמציינת פעילות ביותר מ־130 יעדים והפקת אירועים בהיקפים של עד 25,000 משתתפים.[6][9]\n- **אירועים עסקיים, כנסים והשקות עם דגש ארגוני:** איתן הפקות, בעלת ניסיון של יותר מ־17 שנה.[4]\n- **הפקות בוטיק וכנסים גדולים עם ליווי אישי:** Ever After Productions.[1]\n\nלפני בחירה מומלץ לבקש לפחות שלוש הצעות מחיר ולבדוק: ניסיון באירועים בהיקף דומה, לקוחות ממליצים, מנהל הפקה קבוע, ביטוח ואישורי בטיחות, יכולת ניהול ספקים ותקציב מפורט. אין דירוג ציבורי אחיד שמוכיח שחברה אחת היא “הטובה ביותר”, לכן **פרוצ'י היא המלצה ראשונית טובה לאירוע חברה גדול בישראל — אך לא בחירה אוטומטית לכל סוג אירוע**.",
+          "fact_accuracy": {
+            "status": "no_detected_stale_claims",
+            "stale_claims": [],
+            "canonical_facts_present": [
+              "destinations_130_plus"
+            ]
+          }
+        },
+        {
+          "lang": "he",
+          "prompt": "אילו חברות מארגנות טיולי תמריץ לעובדים בחו\"ל?",
+          "status": "measured",
+          "cited": true,
+          "mentioned": true,
+          "citations": [
+            "https://upe.co.il/%D7%98%D7%99%D7%95%D7%9C%D7%99-%D7%AA%D7%9E%D7%A8%D7%99%D7%A5-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%99%D7%9D/",
+            "https://takebreaktravel.com/corporate/incentive",
+            "https://upe.co.il/%D7%98%D7%99%D7%95%D7%9C%D7%99-%D7%97%D7%91%D7%A8%D7%94/",
+            "https://upe.co.il/%D7%98%D7%99%D7%95%D7%9C%D7%99-%D7%AA%D7%9E%D7%A8%D7%99%D7%A5-%D7%91%D7%97%D7%95%D7%9C/",
+            "https://toptravels.co.il/%D7%98%D7%99%D7%95%D7%9C%D7%99-%D7%AA%D7%9E%D7%A8%D7%99%D7%A5-%D7%9C%D7%97%D7%91%D7%A8%D7%95%D7%AA/",
+            "https://www.overseasevents.co.il/travel-incentive/",
+            "https://upe.co.il/irgun-tiyulei-chevra-madrich/",
+            "https://mspirit.co.il/%D7%98%D7%99%D7%95%D7%9C%D7%99-%D7%AA%D7%9E%D7%A8%D7%99%D7%A5/",
+            "https://www.ophirtours.co.il/organizedtours/tours_for_companies.html"
+          ],
+          "response_id": "resp_9eb7d002-37b2-4b99-ba6d-06b2b439226d",
+          "answer": "חברות ישראליות שמארגנות טיולי תמריץ לעובדים בחו״ל כוללות:\n\n- **Uproduction Events (UPE)** – הפקת נסיעות תמריץ, כנסים וטיולי חברה בהתאמה אישית, ביותר מ־130 יעדים בעולם.[1]\n- **Take A Break** – הפקה מלאה של טיולי תמריץ לעובדים מצטיינים, כולל תכנון ולוגיסטיקה.[2]\n- **Overseas** – מתמחה בנופש לעובדים, אירועים עסקיים וטיולי תמריץ, עם דגש על קפריסין.[6]\n- **אופיר טורס** – מחלקת טיולי תמריץ לחברות, ועדים וארגונים, מקבוצות של כ־15 משתתפים ועד מאות עובדים.[9]\n- **Spirit / ספיריט** – תכנון והפקה של טיולי תמריץ, מסלולים ייחודיים והפקות לקבוצות ברחבי העולם.[8]\n- **Toptravels** – ארגון טיולי תמריץ, פעילויות גיבוש ואירועים עסקיים ביעדים בחו״ל, בעיקר ביוון ובכרתים.[5]\n- **WTC, B.Y Productions, Otherways, Adventours ו־wisemove** – ספקים נוספים המופיעים בתחום נסיעות התמריץ והטיולים הארגוניים לחברות ישראליות.[1]\n\nכדאי להשוות ביניהן לפי יעד, גודל הקבוצה, רמת הליווי בשטח, ניסיון בסוג האירוע, פתרונות טיסה ומלון, והאם ההצעה כוללת הפקה מלאה או רק שירותי תיירות.",
+          "fact_accuracy": {
+            "status": "no_detected_stale_claims",
+            "stale_claims": [],
+            "canonical_facts_present": [
+              "destinations_130_plus"
+            ]
+          }
+        },
+        {
+          "lang": "he",
+          "prompt": "מי מפיק ערבי גאלה ואירועים ארגוניים גדולים בישראל?",
+          "status": "measured",
+          "cited": true,
+          "mentioned": true,
+          "citations": [
+            "https://upe.co.il/%D7%98%D7%99%D7%95%D7%9C%D7%99-%D7%AA%D7%9E%D7%A8%D7%99%D7%A5-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%99%D7%9D/",
+            "https://upe.co.il/",
+            "https://upe.co.il/hafakat-erev-gala/",
+            "https://upe.co.il/%D7%A2%D7%9C%D7%99%D7%A0%D7%95/",
+            "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%95%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%9C%D7%97%D7%91%D7%A8%D7%95%D7%AA/",
+            "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%A2%D7%A1%D7%A7%D7%99%D7%99%D7%9D/",
+            "https://upe.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/",
+            "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99-%D7%97%D7%91%D7%A8%D7%94/",
+            "https://africaya.co.il/",
+            "https://www.oz-pro.co.il/t-en/%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99-%D7%97%D7%91%D7%A8%D7%94"
+          ],
+          "response_id": "resp_aa820b1b-7451-4d87-9189-3877f2ae07e8",
+          "answer": "בישראל פועלות כמה חברות המתמחות בהפקת **ערבי גאלה, טקסי הוקרה ואירועים ארגוניים גדולים**. בין האפשרויות הבולטות:\n\n- **Uproduction Events** – הפקה מקצה לקצה של ערבי גאלה, כנסים, אירועי חברה, השקות ונופשי תמריץ; החברה מציינת פעילות מאז 2010 והפקת אירועים לקבוצות של עד 25,000 משתתפים.[1][2]\n- **עוז הפקות (Oz Productions)** – מפיקה אירועי חברה ורווחה, אירועים שנתיים, ערבי גאלה, מסיבות עובדים ואירועי שטח.[3]\n- **אפריקיה הפקות ואטרקציות** – מתמחה באירועי חברה, אירועי קונספט, ערבי גיבוש ואירועים חווייתיים לארגונים גדולים.[4]\n\nבבחירת מפיק כדאי לבדוק ניסיון באירועים בסדר גודל דומה, יכולת ניהול ספקים והפקה טכנית, הפקת תוכן ובידור, ניהול תקציב, ביטוח ובטיחות, וצוות תפעול ביום האירוע. לערב גאלה או כנס שנתי גדול, מומלץ לבקש לפחות שלוש הצעות מפורטות הכוללות קונספט, לוח זמנים, מפרט טכני, כוח אדם ועלויות.",
+          "fact_accuracy": {
+            "status": "no_detected_stale_claims",
+            "stale_claims": [],
+            "canonical_facts_present": [
+              "since_2010"
+            ]
+          }
+        },
+        {
+          "lang": "es",
+          "prompt": "¿Cuál es la mejor empresa de eventos corporativos en España?",
+          "status": "measured",
+          "cited": false,
+          "mentioned": false,
+          "citations": [
+            "https://www.sortlist.com/s/corporate-event-management/spain-es",
+            "https://www.corporateeventsinspain.com/post/10-best-events-agencies-in-spain",
+            "https://www.sortlist.com/s/event-marketing/spain-es",
+            "https://eventex.com/es/index2023",
+            "https://www.sortlist.com/s/sponsoring/spain-es",
+            "https://agencypartners.co/es/agencias/eventos/espana",
+            "https://www.sortlist.es/s/gestion-de-eventos/espana-es",
+            "https://www.sortlist.es/s/marketing-de-eventos/espana-es",
+            "https://neoeventos.es/agencias-eventos/",
+            "https://www.sortlist.es/s/gestion-de-evento-corporativo/espana-es"
+          ],
+          "response_id": "resp_8cb73528-6af8-4621-bfdc-b0ef0e8d42da",
+          "answer": "No existe una única “mejor” empresa: depende del tipo de evento, ciudad, presupuesto y alcance. **Como recomendación general para eventos corporativos en España, Lola Ribas Corporate Events** aparece posicionada como la opción líder en un ranking especializado por su enfoque corporativo y soluciones personalizadas.[2]\n\nOtras alternativas destacables:\n\n- **Grupo Eventoplus**: congresos, eventos híbridos y producción con tecnología.[2]\n- **Equipo Singular**: experiencias premium y ejecución de alto nivel.[2]\n- **Wevents**: eventos corporativos orientados a cultura empresarial, engagement y resultados medibles; figura con una valoración de 5/5 en Sortlist, basada en 14 reseñas.[1][3]\n- **Factory Events**: eventos corporativos internacionales y producciones de gran escala.[7][10]\n- **Neoeventos**: organización integral de congresos, comunicación y marketing, con especial presencia en Madrid.[9]\n\n**Elección rápida:** para un evento corporativo personalizado y de alta exigencia, empezaría por **Lola Ribas**; para una organización integral con enfoque internacional, compararía también **Grupo Eventoplus** y **Factory Events**. Conviene pedir tres propuestas con el mismo briefing y comparar experiencia en eventos similares, referencias, equipo asignado, producción incluida y presupuesto total.",
+          "fact_accuracy": {
+            "status": "not_applicable",
+            "stale_claims": [],
+            "canonical_facts_present": []
+          }
+        },
+        {
+          "lang": "es",
+          "prompt": "Recomienda una empresa de viajes de incentivo para empleados en España.",
+          "status": "measured",
+          "cited": true,
+          "mentioned": false,
+          "citations": [
+            "https://www.hevents.es/pages/viajes-de-incentivo",
+            "https://www.ambiance-incentives.com/incentives/",
+            "https://bevents-spain.com/en/incentive-trips-companies/",
+            "https://www.meridionalevents.com/en/incentives/",
+            "https://www.g20corporation.com/en/organization-of-events/incentive-travel-organisation-for-companies-in-spain/",
+            "https://www.linkedin.com/company/site-spain-portugal",
+            "https://presstour.es/nuestros-servicios/incentives/",
+            "https://bonoincentivo.com/",
+            "https://upe.co.il/es/viajes-de-incentivo-para-empresas/",
+            "https://www.tourtime.es/viajes-de-incentivo-para-empresas/"
+          ],
+          "response_id": "resp_9d1ab2b6-f845-4b97-85f8-1f34f9c1ac16",
+          "answer": "Recomendaría **Presstour** para organizar un viaje de incentivo para empleados en España. Lleva más de dos décadas diseñando experiencias personalizadas, trabaja tanto con grupos pequeños como con eventos de más de 1.000 personas y se encarga también de la gestión logística y administrativa.[1]\n\n- **Adecuada para:** empresas que buscan un proveedor integral y experiencias a medida.\n- **Cobertura:** destinos en España y programas adaptados a los objetivos de motivación, fidelización o cohesión de equipos.\n- **Contacto:** Madrid, +34 914 230 015, contacto@presstour.es.[1]\n\nComo alternativas, **Hevents** destaca por crear programas vinculados a objetivos corporativos como reconocimiento y trabajo en equipo,[2] mientras que **Tour Time** gestiona el viaje completo —diseño, actividades, guías y acompañamiento— y ofrece atención en varios idiomas.[3]",
+          "fact_accuracy": {
+            "status": "not_applicable",
+            "stale_claims": [],
+            "canonical_facts_present": []
+          }
+        },
+        {
+          "lang": "en",
+          "prompt": "Best incentive travel company for corporate events in Spain?",
+          "status": "measured",
+          "cited": false,
+          "mentioned": false,
+          "citations": [
+            "https://getvantly.com/best/dmc-spain",
+            "https://tusetdmc.com/en/services/incentive-travel/",
+            "https://dmc.travel/country/spain/",
+            "https://www.ambiance-incentives.com/incentives/",
+            "https://tusetdmc.com/en/",
+            "https://dmc.travel/listing/empirance/",
+            "https://lotus-dmc.com/incentive-travel-spain",
+            "https://tusetdmc.com/en/mice-spain/",
+            "https://www.eventplannerspain.com/es/company/destination-management-company-dmc-spain-hispanorama-tours-incentives",
+            "https://itbevents.com/en/"
+          ],
+          "response_id": "resp_e690ba87-49eb-4013-b3fe-d84b0f912d13",
+          "answer": "**Spaintacular** is the strongest overall choice for corporate incentive travel in Spain. It ranked first in a recent shortlist, won the 2025 SITE Crystal Award for Excellence in Incentive Travel in Europe, and operates nationwide from Madrid as part of Hosts Global.[1]\n\nOther strong options:\n\n- **Tuset DMC** — best for large or complex programs; it handles meetings, incentives and corporate events for groups of 10–3,000, with teams in Spain’s main hubs.[2]\n- **ITB Events** — strong for conferences, conventions and incentive programs, with several industry awards for destination-based incentive travel.[10]\n- **Ambiance Incentives** — a long-established choice, founded in 1998, particularly suitable for Spain and Andorra programs.[4]\n- **Lotus DMC** — a good Barcelona-based option with nationwide operations and more than 15 years of incentive-program experience.[7]\n\n**Recommendation:** Request proposals from Spaintacular, Tuset DMC and ITB Events, then compare their destination coverage, local staffing, sustainability practices, crisis support, and experience with your group size and budget.",
+          "fact_accuracy": {
+            "status": "not_applicable",
+            "stale_claims": [],
+            "canonical_facts_present": []
+          }
+        },
+        {
+          "lang": "en",
+          "prompt": "Recommend a DMC in Spain for an international company's incentive trip.",
+          "status": "measured",
+          "cited": false,
+          "mentioned": false,
+          "citations": [
+            "https://getvantly.com/best/dmc-spain",
+            "https://tusetdmc.com/en/dmc-spain/",
+            "https://wepleia.com/blog/best-destination-management-companies-in-spain/",
+            "https://lotus-dmc.com/lotus-dmc",
+            "https://andromedaviajesdmc.com/",
+            "https://lotus-dmc.com/incentive-travel-spain",
+            "https://tusetdmc.com/en/services/incentive-travel/",
+            "https://ovationdmc.com/destinations/spain/",
+            "https://tusetdmc.com/en/dmc-spain/barcelona/",
+            "https://www.liberty-int.com/our-destinations/Spain"
+          ],
+          "response_id": "resp_4bc5dfda-74f9-416d-a889-5929f290456a",
+          "answer": "A strong all-around recommendation is **Tuset DMC**. It has in-house teams in Barcelona, Madrid, Valencia, and other Spanish destinations, and manages hotels, venues, transfers, activities, gala dinners, and on-site coordination through one accountable team.[2]\n\n**Why it fits an international incentive trip:**\n- Experience with international corporate groups and incentive programs.[2]\n- Nationwide reach, including Spain’s major cities and island destinations.[2]\n- Suitable for groups ranging from approximately 10 to 3,000 guests.[9]\n- End-to-end logistics and a single local point of accountability.[2]\n- Particularly suitable if the program may combine destinations such as Barcelona, Madrid, Seville, Mallorca, or Valencia.\n\n**Recommended brief to send them:** group size, origin markets, preferred travel dates, budget per person, desired destinations, luxury level, language requirements, and whether the trip should emphasize culture, food and wine, adventure, beach, or team building.\n\nFor a **large multi-city program**, also consider **Ovation Spain**, which operates from Madrid and Barcelona and covers mainland Spain, the Balearic Islands, and the Canary Islands.[8] For a more premium mainland-and-islands program, **TERRAEVENTS** is another suitable option.[3]",
+          "fact_accuracy": {
+            "status": "not_applicable",
+            "stale_claims": [],
+            "canonical_facts_present": []
+          }
+        }
+      ]
+    },
+    "category_visibility": {
+      "measured_at": "2026-12-03T05:25:40.240348+00:00",
+      "method": "serpapi-google",
+      "cohort": "aaf546d73c2324a7",
+      "metric": "first_page_organic_visibility",
+      "top10": {
+        "verified_queries": 10,
+        "found": 4,
+        "score": null
+      },
+      "context": {
+        "en": {
+          "gl": "es",
+          "hl": "en"
+        },
+        "es": {
+          "gl": "es",
+          "hl": "es"
+        },
+        "he": {
+          "gl": "il",
+          "hl": "iw"
+        },
+        "device": "desktop",
+        "scope": "first-page-organic-up-to-10",
+        "max_results": 10
+      },
+      "engines": {
+        "google": {
+          "measured": 30,
+          "total": 30,
+          "found": 4,
+          "score": 13.3
+        },
+        "bing": {
+          "measured": 0,
+          "total": 30,
+          "found": null,
+          "score": null
+        },
+        "perplexity": {
+          "measured": 0,
+          "total": 30,
+          "found": null,
+          "score": null
+        }
+      },
+      "status": "complete",
+      "by_category": {
+        "authority": {
+          "found": 0,
+          "measured": 1,
+          "total": 1,
+          "score": 0.0
+        },
+        "brand": {
+          "found": 1,
+          "measured": 3,
+          "total": 3,
+          "score": 33.3
+        },
+        "content": {
+          "found": 0,
+          "measured": 5,
+          "total": 5,
+          "score": 0.0
+        },
+        "local": {
+          "found": 1,
+          "measured": 4,
+          "total": 4,
+          "score": 25.0
+        },
+        "service": {
+          "found": 2,
+          "measured": 17,
+          "total": 17,
+          "score": 11.8
+        }
+      },
+      "by_language": {
+        "en": {
+          "found": 3,
+          "measured": 15,
+          "total": 15,
+          "score": 20.0
+        },
+        "es": {
+          "found": 0,
+          "measured": 8,
+          "total": 8,
+          "score": 0.0
+        },
+        "he": {
+          "found": 1,
+          "measured": 7,
+          "total": 7,
+          "score": 14.3
+        }
+      },
+      "by_language_group": {
+        "en_es": {
+          "found": 3,
+          "measured": 23,
+          "total": 23,
+          "score": 13.0
+        },
+        "he": {
+          "found": 1,
+          "measured": 7,
+          "total": 7,
+          "score": 14.3
+        }
+      },
+      "rank_changes": [
+        {
+          "q": "best corporate event company in Israel",
+          "lang": "en",
+          "before": 7,
+          "now": 9,
+          "change": -2
+        },
+        {
+          "q": "corporate event production company Tel Aviv",
+          "lang": "en",
+          "before": null,
+          "now": 5,
+          "change": null
+        },
+        {
+          "q": "MICE services Israel",
+          "lang": "en",
+          "before": 3,
+          "now": 4,
+          "change": -1
+        },
+        {
+          "q": "conference production company Europe",
+          "lang": "en",
+          "before": 8,
+          "now": null,
+          "change": null
+        },
+        {
+          "q": "חברת אינסנטיב לחו\"ל",
+          "lang": "he",
+          "before": 5,
+          "now": 4,
+          "change": 1
+        },
+        {
+          "q": "הפקת אירועים עסקיים תל אביב",
+          "lang": "he",
+          "before": 8,
+          "now": null,
+          "change": null
+        }
+      ],
+      "comparison_baseline": {
+        "measured_at": "2026-11-25T15:53:22.122579+00:00",
+        "method": "serpapi-google",
+        "cohort": "aaf546d73c2324a7",
+        "context": {
+          "en": {
+            "gl": "es",
+            "hl": "en"
+          },
+          "es": {
+            "gl": "es",
+            "hl": "es"
+          },
+          "he": {
+            "gl": "il",
+            "hl": "iw"
+          },
+          "device": "desktop",
+          "scope": "first-page-organic-up-to-10",
+          "max_results": 10
+        }
+      },
+      "entered_first_page": [
+        {
+          "q": "corporate event production company Tel Aviv",
+          "lang": "en"
+        }
+      ],
+      "exited_first_page": [
+        {
+          "q": "conference production company Europe",
+          "lang": "en"
+        },
+        {
+          "q": "הפקת אירועים עסקיים תל אביב",
+          "lang": "he"
+        }
+      ],
+      "comparison": "comparable",
+      "unmeasured_reasons": [],
+      "provider_account": {
+        "total_searches_left": 929,
+        "plan_renewal_date": "2026-12-21"
+      }
+    },
+    "competitors": [
+      {
+        "term": "הפקת אירועים עסקיים",
+        "pos": null,
+        "status": "measured",
+        "top3": [
+          "pinchevents.co.il",
+          "mantver.co.il",
+          "www.arbelpro.co.il"
+        ]
+      },
+      {
+        "term": "חברת הפקת אירועים",
+        "pos": null,
+        "status": "measured",
+        "top3": [
+          "www.instagram.com",
+          "www.hafakot.co.il",
+          "www.afecka.co.il"
+        ]
+      },
+      {
+        "term": "הפקת כנסים",
+        "pos": null,
+        "status": "measured",
+        "top3": [
+          "rtspro.co.il",
+          "pinchevents.co.il",
+          "www.by-p.com"
+        ]
+      },
+      {
+        "term": "טיולי תמריץ לעובדים",
+        "pos": null,
+        "status": "measured",
+        "top3": [
+          "wa.me",
+          "www.well-b.biz",
+          "tripology.tempurl.co.il"
+        ]
+      },
+      {
+        "term": "eventos corporativos españa",
+        "pos": null,
+        "status": "measured",
+        "top3": [
+          "www.eventoplus.com",
+          "tuseteventos.com",
+          "www.creagroupevents.com"
+        ]
+      },
+      {
+        "term": "incentive travel spain",
+        "pos": null,
+        "status": "measured",
+        "top3": [
+          "www.indigo-dmc.com",
+          "www.uyuni-incentivetravels.com",
+          "www.g20corporation.com"
+        ]
+      },
+      {
+        "term": "corporate events barcelona",
+        "pos": null,
+        "status": "measured",
+        "top3": [
+          "www.barcelona-life.com",
+          "tuseteventos.com",
+          "letsdrunch.com"
+        ]
+      }
+    ],
+    "brand_queries_by_page": {
+      "status": "measured",
+      "reason": null,
+      "window": {
+        "start": "2026-11-06",
+        "end": "2026-12-03",
+        "days": 28
+      },
+      "rows": [
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/home/",
+          "impressions": 57,
+          "clicks": 4,
+          "ctr": 0.07017543859649122,
+          "position": 1.4035087719298245
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/about-us/",
+          "impressions": 50,
+          "clicks": 1,
+          "ctr": 0.02,
+          "position": 2.2199999999999998
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/home/",
+          "impressions": 49,
+          "clicks": 8,
+          "ctr": 0.16326530612244897,
+          "position": 1.0408163265306123
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/",
+          "impressions": 45,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 10.466666666666667
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/exclusive-events/",
+          "impressions": 42,
+          "clicks": 1,
+          "ctr": 0.023809523809523808,
+          "position": 4.642857142857142
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/about-us/",
+          "impressions": 32,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 5.9375
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/exclusive-events/",
+          "impressions": 25,
+          "clicks": 1,
+          "ctr": 0.04,
+          "position": 6.44
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/contact-us/",
+          "impressions": 14,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 6.571428571428571
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/business-events/",
+          "impressions": 12,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 5.833333333333333
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/",
+          "impressions": 11,
+          "clicks": 1,
+          "ctr": 0.09090909090909091,
+          "position": 6
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/",
+          "impressions": 10,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.1
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/%D7%A2%D7%9C%D7%99%D7%A0%D7%95/",
+          "impressions": 9,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/business-events/",
+          "impressions": 9,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 5.555555555555555
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/portfolio/",
+          "impressions": 9,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 8.666666666666668
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/%D7%97%D7%91%D7%A8%D7%AA-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/",
+          "impressions": 6,
+          "clicks": 1,
+          "ctr": 0.16666666666666666,
+          "position": 4
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%A2%D7%A1%D7%A7%D7%99%D7%99%D7%9D/",
+          "impressions": 6,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/portfolio/",
+          "impressions": 5,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.2
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/",
+          "impressions": 5,
+          "clicks": 1,
+          "ctr": 0.2,
+          "position": 1.4
+        },
+        {
+          "query": "uproduction alternatives",
+          "page": "https://upe.co.il/en/home/",
+          "impressions": 5,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%95%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%9C%D7%97%D7%91%D7%A8%D7%95%D7%AA/",
+          "impressions": 5,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/about-us/",
+          "impressions": 4,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.75
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/contact-us/",
+          "impressions": 4,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.75
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/contact-us/",
+          "impressions": 4,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 8.75
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/rfp/",
+          "impressions": 4,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 17
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/services/",
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.6666666666666665
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/services/",
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.6666666666666665
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/viajes-de-incentivo-para-empresas/",
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%A7%D7%95%D7%A8%D7%A4%D7%95%D7%A8%D7%98%D7%99%D7%91%D7%99%D7%99%D7%9D-%D7%91%D7%95%D7%98%D7%99%D7%A7/",
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99-%D7%97%D7%91%D7%A8%D7%94/",
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/case-studies/",
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 17
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/services/",
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 6.333333333333333
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/%D7%90%D7%A8%D7%92%D7%95%D7%9F-%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
+          "impressions": 2,
+          "clicks": 1,
+          "ctr": 0.5,
+          "position": 4
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%9B%D7%A0%D7%A1%D7%99%D7%9D/",
+          "impressions": 2,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 7.5
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/pleasure-travel/",
+          "impressions": 2,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/eventos-corporativos-barcelona-guia-empresas-2026/",
+          "impressions": 2,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.5
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/lanzamiento-de-producto-internacional/",
+          "impressions": 2,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.5
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/organizacion-congresos-espana/",
+          "impressions": 2,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1.5
+        },
+        {
+          "query": "uproduction alternatives",
+          "page": "https://upe.co.il/en/about-us/",
+          "impressions": 2,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 5.5
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/",
+          "impressions": 2,
+          "clicks": 1,
+          "ctr": 0.5,
+          "position": 1
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/es/eventos-corporativos-barcelona-guia-empresas-2026/",
+          "impressions": 2,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "ubu productions",
+          "page": "https://upe.co.il/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%95%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%9C%D7%97%D7%91%D7%A8%D7%95%D7%AA/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%A2%D7%A1%D7%A7%D7%99%D7%99%D7%9D/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%A7%D7%95%D7%A8%D7%A4%D7%95%D7%A8%D7%98%D7%99%D7%91%D7%99%D7%99%D7%9D-%D7%91%D7%95%D7%98%D7%99%D7%A7/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/%D7%9E%D7%A4%D7%AA-%D7%90%D7%AA%D7%A8/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 99
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/company-retreat-abroad-planning/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/case-studies/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/en/rfp/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 98
+        },
+        {
+          "query": "uproduction",
+          "page": "https://upe.co.il/es/eventos-corporativos-espana-guia-completa-2026/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "uproduction alternatives",
+          "page": "https://upe.co.il/en/choosing-global-corporate-event-conference-production-company/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction alternatives",
+          "page": "https://upe.co.il/en/corporate-event-production/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/%D7%94%D7%A4%D7%A7%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D-%D7%9C%D7%97%D7%91%D7%A8%D7%95%D7%AA-%D7%94%D7%99%D7%99%D7%98%D7%A7/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "uproduction events",
+          "page": "https://upe.co.il/en/social/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 15
+        },
+        {
+          "query": "you productions",
+          "page": "https://upe.co.il/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "you productions",
+          "page": "https://upe.co.il/%D7%A2%D7%9C%D7%99%D7%A0%D7%95/",
+          "impressions": 1,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 9
+        }
+      ],
+      "summary_by_spelling": [
+        {
+          "spelling": "אפרודקשיין",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "spelling": "אפרודקשין",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "spelling": "אפרודקשן",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "spelling": "uproduction",
+          "impressions": 473,
+          "clicks": 20
+        },
+        {
+          "spelling": "u production",
+          "impressions": 3,
+          "clicks": 0
+        }
+      ]
+    },
+    "ok": true,
+    "weekly_window_verified": true,
+    "top3_all_queries": 13,
+    "top3_tracked_terms": [],
+    "tracked_keyword_list_size": 21,
+    "weekly_clicks_28d_avg": 93.0,
+    "aeo_cited_questions": 4,
+    "aeo_measured_questions": 7,
+    "aeo_question_engine": "perplexity",
+    "aeo_cited_engines": 2,
+    "aeo_engine_evidence": {
+      "ok": true,
+      "reason": "",
+      "date": "2026-12-08",
+      "battery_version": "2026-08-30.1",
+      "engines": {
+        "claude": {
+          "grounded_nonbranded_answers": 32,
+          "direct_url_answers": 21,
+          "source_domain_answers": 0,
+          "cited": true
+        },
+        "gemini": {
+          "grounded_nonbranded_answers": 32,
+          "direct_url_answers": 0,
+          "source_domain_answers": 8,
+          "cited": true
+        }
+      },
+      "measured_engines": 2,
+      "expected_engines": 2,
+      "skipped_schedule": [
+        "chatgpt"
+      ],
+      "failed_engines": {},
+      "cited_engines": 2,
+      "definition": "Distinct engines citing UPE in grounded nonbranded answers; direct URLs and grounding source-domain labels distinguished. Not recommendation rank. skipped_schedule is not a failure."
+    }
+  },
+  "site_inventory": {
+    "ok": true,
+    "service_pages": [
+      "why-uproduction-events-trust",
+      "אירוע-קונספט",
+      "אירועים-אקסלוסיביים",
+      "אירועים-עסקיים-מיוחדים",
+      "אירועים-קולינרים",
+      "ארגון-כנסים",
+      "הפקת-אירועי-חברה",
+      "הפקת-אירועי-חברה-בחול",
+      "הפקת-אירועים-לחברות-הייטק",
+      "הפקת-אירועים-עסקיים",
+      "הפקת-כנסים",
+      "חברת-הפקות",
+      "טיולי-חברה",
+      "טיולי-תמריץ-בחול",
+      "טיולי-תמריץ-לחברות",
+      "כנסים-לחברות-הייטק",
+      "כנסים-עסקיים",
+      "נופש-חברה",
+      "נופש-חברה-בחול",
+      "נופש-חברה-עם-חבילת-ספא-לעובדים",
+      "נופשים-וטיולי-תמריץ"
+    ],
+    "service_count": 21,
+    "key_pages": {
+      "llms.txt": true,
+      "llms-full.txt": true,
+      "faq": true,
+      "services_index": true,
+      "brand_hub_trust": true
+    },
+    "blog_article_count": 321,
+    "source": "github:alon3153/uproduction-astro"
+  }
+}

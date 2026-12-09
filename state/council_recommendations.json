@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "scores": {
-    "instagram": 38,
-    "facebook": 30,
+    "instagram": 32,
+    "facebook": 38,
     "tiktok": 5,
     "linkedin": 62,
-    "youtube": 20,
+    "youtube": 18,
     "google_organic_geo": 22,
-    "overall": 61
+    "overall": 55
   },
   "recommendations": [
     {
@@ -26,29 +26,7 @@
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הפץ את lead-source-guidance.md הקיים (status: draft_ready, לא הופץ) — הגדר כלל: בדוק referrer + UTM ב-GA4 לפני שמירת Other/(none) ב-Salesforce; שינוי תווית אינו מוסיף לידים לספירה",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "leads",
-      "status": "candidate",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
-    },
-    {
-      "category": "gated",
-      "priority": "P0",
-      "action_key": "top3-keyword-ranking-push",
-      "owner": "executor drafts; Alon approves",
-      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "מונחי מעקב ב-Top-3",
-        "value": 0,
-        "target": 3,
-        "unit": "",
-        "status": "❌"
-      },
-      "evidence_url": "https://www.pathandcompass.com/2026-seo-changes-event-companies-need-to-know/",
-      "target_url": "https://upe.co.il/הפקות-אירועים-לחברות/",
-      "action": "בדוק update_required מתועד לדפי הזדמנות מחוץ ל-cooldown: הפקות-אירועים-לחברות (cooldown עבר 2026-12-13) ואירועי-חברה (homepage pos.19.5, 922 impressions) — אם issue פתוח קיים, הכן טיוטת עדכון ממוקד עם תשובה-ראשית, FAQ תואם כוונת קנייה, ו-pricing signals בסיסיים; אל תשכתב ללא issue מתועד",
+      "action": "הפץ את טיוטת הנחיית ייחוס המקורות הקיימת (deliverable: lead-source-guidance.md, status: draft_ready, לא הופצה) — הגדר כלל ב-Salesforce: לכל רשומת 'Other' או '(none)' חדשה, בדוק referrer+UTM ב-GA4 לפני שמירה; שינוי תווית אינו מוסיף לידים לספירה הכוללת.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "channel": "google_organic_geo",
       "status": "candidate",
@@ -59,28 +37,6 @@
       "priority": "P1",
       "action_key": "linkedin-executive-posting",
       "owner": "executor drafts; Alon approves",
-      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "מונחי מעקב ב-Top-3",
-        "value": 0,
-        "target": 3,
-        "unit": "",
-        "status": "❌"
-      },
-      "evidence_url": "https://voladolabs.ai/linkedin-marketing-for-b2b-whats-actually-working-in-2026/",
-      "target_url": null,
-      "action": "הפעל initiative d477123a: הכן טיוטות פוסט case-study מפרופיל מנכ\"ל — סיפור קצר (3-5 שורות) עם תמונה אמיתית מהפקה + שאלה לקהל; לינק בתגובה ראשונה, לא בגוף הפוסט; כל פוסט ממתין לאישור מפורש לפני פרסום",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "linkedin",
-      "status": "candidate",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
-    },
-    {
-      "category": "gated",
-      "priority": "P2",
-      "action_key": "tiktok-behind-scenes",
-      "owner": "executor drafts; Alon approves",
       "success_metric": "נוכחות סושיאל (רצפה): בסיס 43.0; יעד המדד 5. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
@@ -90,11 +46,11 @@
         "unit": "",
         "status": "✅"
       },
-      "evidence_url": null,
-      "target_url": null,
-      "action": "הפעל initiative dc82116b: 3 קליפים 'מאחורי הקלעים' (60 שניות, vertical, ללא תסריט) מהפקה אמיתית — פרסם ב-TikTok ושתף ב-Instagram Reels לחיסכון בתפוקה; כל קליפ ממתין לאישור מפורש; מדוד reach/קליפ כנתוני בסיס לניסוי",
+      "evidence_url": "https://www.b2bcontentshow.com/blog/b2b-linkedin-content-strategy/",
+      "target_url": "https://www.linkedin.com/feed/update/urn:li:share:7533824921320394752",
+      "action": "הפעל initiative d477123a: הכן 4 טיוטות פוסט case-study מפרופיל מנהל בכיר — פורמט carousel 3 שקפים עם נתון ממשי מהפקה אמיתית + שאלה פתוחה לקהל; הוסף קישור לדף שירות רלוונטי בcomment הראשון (לא בגוף הפוסט); כל פוסט ממתין לאישור מפורש לפני פרסום. אין להניח reach target.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "tiktok",
+      "channel": "linkedin",
       "status": "candidate",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
     }

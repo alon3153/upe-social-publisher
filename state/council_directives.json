@@ -1,29 +1,12 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי תוכן LinkedIn: 2 פוסטים/שבוע מפרופיל אישי של מנהל — פורמט סיפור אחד קצר (3-5 שורות) עם תמונה אמיתית מהפקה, ללא לינק בגוף הפוסט (לינק בתגובה ראשונה)",
+      "action": "ניסוי תוכן LinkedIn: 4 שבועות של פוסטים מפרופיל מנהל בכיר (לא דף חברה) בפורמט case-study קצר — 3-4 פוסטים/שבוע; מדוד engagement rate ו-profile visits מ-ICP לאחר 4 שבועות לעומת בסיס 37% הנוכחי",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "linkedin",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "מונחי מעקב ב-Top-3",
-        "value": 0,
-        "target": 3,
-        "unit": "",
-        "status": "❌"
-      },
-      "status": "candidate",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות."
-    },
-    {
-      "category": "safe_auto",
-      "action": "ניסוי hashtag ב-Instagram: בדוק 3 האשטגים מקצועיים עבריים (כגון #הפקתאירועים #כנסעסקי #טיולתמריץ) מול 3 hashtags ניטרליים על פני 4 שבועות — מדוד reach לפוסט",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "instagram",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
@@ -38,20 +21,20 @@
     },
     {
       "category": "safe_auto",
-      "action": "ניסוי קדנס YouTube: הפחת לשבוע אחד בין העלאות — בדוק אם impression-per-video גדל; תיעד את תאריכי ה-upload ואת lifetime impressions לכל סרטון בגיליון",
+      "action": "ניסוי קצב Instagram: הפחת ל-7 פוסטים/שבוע (מ-12) ובדוק אם ה-reach הממוצע לפוסט עולה — מדוד reach/post לאחר שבועיים לעומת 31.7 הנוכחי",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "youtube",
+      "channel": "instagram",
       "evidence": {
         "source": "scorecard",
-        "metric": "קליקים אורגניים/שבוע",
-        "value": 48,
-        "target": 300,
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 43.0,
+        "target": 5,
         "unit": "",
-        "status": "❌"
+        "status": "✅"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "קליקים אורגניים/שבוע: בסיס 48; יעד המדד 300. יש להשוות תקופות תואמות."
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 43.0; יעד המדד 5. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
@@ -60,7 +43,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "instagram": {
-      "max_posts_per_week": 5,
+      "max_posts_per_week": 7,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
@@ -78,8 +61,8 @@
   },
   "channel_priority": [
     "linkedin",
-    "instagram",
     "facebook",
+    "instagram",
     "youtube",
     "tiktok"
   ],
