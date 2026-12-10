@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "scores": {
     "instagram": 32,
-    "facebook": 38,
+    "facebook": 10,
     "tiktok": 5,
     "linkedin": 62,
-    "youtube": 18,
+    "youtube": 12,
     "google_organic_geo": 22,
     "overall": 55
   },
@@ -14,7 +14,7 @@
       "category": "gated",
       "priority": "P0",
       "action_key": "salesforce-attribution-fix",
-      "owner": "executor drafts; Alon approves",
+      "owner": "Marketing Ops drafts; Alon approves הפצה",
       "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
@@ -26,31 +26,53 @@
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הפץ את טיוטת הנחיית ייחוס המקורות הקיימת (deliverable: lead-source-guidance.md, status: draft_ready, לא הופצה) — הגדר כלל ב-Salesforce: לכל רשומת 'Other' או '(none)' חדשה, בדוק referrer+UTM ב-GA4 לפני שמירה; שינוי תווית אינו מוסיף לידים לספירה הכוללת.",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "google_organic_geo",
+      "action": "הפץ את טיוטת ה-lead-source-guidance.md הקיימת (status: draft_ready, לא הופצה). הגדר: בדיקת referrer+UTM ב-GA4 לפני שמירת 'Other'; אסור לסווג כ-'Web' ללא ראיה. שינוי תווית לא מוסיף לידים לספירה הכוללת.",
+      "channel": "leads",
       "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
     },
     {
       "category": "gated",
       "priority": "P1",
       "action_key": "linkedin-executive-posting",
-      "owner": "executor drafts; Alon approves",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 43.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+      "owner": "מנכ\"ל/מנהל בכיר מכין טיוטה; Alon מאשר לפני פרסום",
+      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "מונחי מעקב ב-Top-3",
+        "value": 0,
+        "target": 3,
+        "unit": "",
+        "status": "❌"
+      },
+      "evidence_url": "https://www.b2bcontentshow.com/blog/b2b-linkedin-content-strategy/",
+      "target_url": null,
+      "action": "הפעל initiative d477123a: הכן טיוטות פוסט case-study מפרופיל מנהל — פורמט carousel 8-12 שקפים (בעל narrative arc: אתגר→ראיה→פתרון→תוצאה); הכנס קישור חיצוני לתגובה הראשונה ולא בגוף הפוסט. כל פוסט ממתין לאישור מפורש. אל תשתמש בתוכן AI-generated גנרי.",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "channel": "linkedin",
+      "status": "candidate",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
+    },
+    {
+      "category": "gated",
+      "priority": "P1",
+      "action_key": "tiktok-behind-scenes",
+      "owner": "צוות הפקה מצלם; Alon מאשר קליפ לפני פרסום",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 36.0; יעד המדד 5. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
-        "value": 43.0,
+        "value": 36.0,
         "target": 5,
         "unit": "",
         "status": "✅"
       },
-      "evidence_url": "https://www.b2bcontentshow.com/blog/b2b-linkedin-content-strategy/",
-      "target_url": "https://www.linkedin.com/feed/update/urn:li:share:7533824921320394752",
-      "action": "הפעל initiative d477123a: הכן 4 טיוטות פוסט case-study מפרופיל מנהל בכיר — פורמט carousel 3 שקפים עם נתון ממשי מהפקה אמיתית + שאלה פתוחה לקהל; הוסף קישור לדף שירות רלוונטי בcomment הראשון (לא בגוף הפוסט); כל פוסט ממתין לאישור מפורש לפני פרסום. אין להניח reach target.",
+      "evidence_url": null,
+      "target_url": null,
+      "action": "הפעל initiative dc82116b: 3 קליפים behind-the-scenes (60 שניות, vertical, ללא תסריט) מהפקה אמיתית — TikTok ראשוני, שתף ל-Reels לחיסכון בתפוקה. TikTok לא פעיל כרגע (0 פוסטים); זהו ניסוי בסיסי. כל קליפ ממתין לאישור.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "linkedin",
+      "channel": "tiktok",
       "status": "candidate",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
     }
