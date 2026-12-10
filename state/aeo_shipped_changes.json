@@ -2,13 +2,13 @@
   "changes": [
     {
       "url": "https://upe.co.il/הפקת-כנסים/",
-      "last_changed": "2026-11-01",
+      "last_changed": "2026-12-08",
       "aliases": [
         "הפקת כנסים בינלאומיים",
         "הפקת כנסים עסקיים בחול",
         "international conference production"
       ],
-      "source": "https://github.com/alon3153/uproduction-astro/commit/7530030adbe451d4125670e5eff27466410b867f",
+      "source": "https://github.com/alon3153/uproduction-astro/commit/e3581e9e07a28b4ee38d2db421ef3e55c8371fb2",
       "intents": [
         "bh_il_kenes"
       ],
@@ -22,15 +22,20 @@
           "previous_last_changed": "2026-09-21",
           "previous_source": "https://github.com/alon3153/uproduction-astro/commit/1681de0f90d46b92dc0d118eedf0542c70b0b49b",
           "recorded_at": "2026-11-04"
+        },
+        {
+          "previous_last_changed": "2026-11-01",
+          "previous_source": "https://github.com/alon3153/uproduction-astro/commit/7530030adbe451d4125670e5eff27466410b867f",
+          "recorded_at": "2026-12-10"
         }
       ],
-      "evaluation_not_before": "2026-11-29",
-      "change_evidence": "Merged PR228 on November1, commit 7530030adbe451d4125670e5eff27466410b867f. Hi-tech page has a new answer-first opening; conference and comparison pages have new cross-language internal links. Conservatively restart the SEO observation window for all four affected pages. Preserve prior windows as history; source drift is not zero traffic.",
-      "last_change_verified_at": "2026-11-04",
+      "evaluation_not_before": "2027-01-05",
+      "change_evidence": "PR315 merged December8 with Alon's approval (02.12.2026). Opening under H1: the 15-word tagline replaced by a 51-word answer-first paragraph. Seven H2s moved from 'ועידות חברה בחו״ל' wording to 'הפקת כנס'. Title, description, slug, canonical, schema and FAQ unchanged. Vercel production deployment completed December8; new paragraph and all seven H2s verified on the live page December8. No ranking forecast.",
+      "last_change_verified_at": "2026-12-08",
       "audit": {
         "completed_at": "2026-12-02",
         "update_required": true,
-        "evidence": "Live fetch 02.12.2026: 200, self-canonical, FAQPage+Service+Organization JSON-LD present. Gaps: (1) first paragraph under H1 is a 15-word tagline, not a standalone 40-60-word answer; (2) 6 of 11 H2s say 'ועידות חברה בחו״ל' instead of the page term 'הפקת כנסים' (plan 12.11 step 8, held — needs Alon's decision); (3) no visible author/last-updated and no dateModified in JSON-LD; (4) tracked HE keywords 'חברת הפקת כנסים בינלאומיים בוטיק' and 'חברת הפקה לכנסים לחברות הייטק' are not answered in the opening.",
+        "evidence": "Live fetch 02.12.2026: 200, self-canonical, FAQPage+Service+Organization JSON-LD present. Gaps: (1) first paragraph under H1 is a 15-word tagline, not a standalone 40-60-word answer; (2) 6 of 11 H2s say 'ועידות חברה בחו״ל' instead of the page term 'הפקת כנסים' (plan 12.11 step 8, held — needs Alon's decision); (3) no visible author/last-updated and no dateModified in JSON-LD; (4) tracked HE keywords 'חברת הפקת כנסים בינלאומיים בוטיק' and 'חברת הפקה לכנסים לחברות הייטק' are not answered in the opening. | Update 10.12.2026: gaps (1) and (2) shipped in PR315 on 08.12.2026. Gaps (3) and (4) remain open, awaiting Alon's approval.",
         "auditor": "claude-session 02.12.2026",
         "decision_owner": "Alon"
       }
