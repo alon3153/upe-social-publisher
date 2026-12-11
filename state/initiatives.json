@@ -18802,7 +18802,7 @@
     "channel": "leads",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "salesforce-attribution-fix",
-    "owner": "Marketing Ops drafts; Alon approves הפצה",
+    "owner": "Marketing Ops מפיץ; Alon מאשר הפצה",
     "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות."
   },
   "2769e4c7": {
@@ -18963,8 +18963,8 @@
     "channel": "linkedin",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "linkedin-executive-posting",
-    "owner": "מנכ\"ל/מנהל בכיר מכין טיוטה; Alon מאשר לפני פרסום",
-    "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
+    "owner": "Content lead מכין טיוטות; מנכ״ל מאשר ומפרסם מפרופיל אישי",
+    "success_metric": "נוכחות סושיאל (רצפה): בסיס 33.0; יעד המדד 5. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
@@ -19026,12 +19026,12 @@
     "created": "2026-09-30",
     "updated": "2026-10-06",
     "kind": "recommendation",
-    "priority": "P1",
+    "priority": "P2",
     "channel": "tiktok",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "tiktok-behind-scenes",
-    "owner": "צוות הפקה מצלם; Alon מאשר קליפ לפני פרסום",
-    "success_metric": "נוכחות סושיאל (רצפה): בסיס 36.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+    "owner": "Content team מכין קליפים; Alon מאשר לפני פרסום",
+    "success_metric": "נוכחות סושיאל (רצפה): בסיס 33.0; יעד המדד 5. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
@@ -19176,7 +19176,7 @@
     "channel": "google_organic_geo",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "top3-keyword-ranking-push",
-    "owner": "executor drafts; Alon approves",
+    "owner": "SEO lead מכין טיוטה; Alon מאשר לפני פרסום",
     "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0
   },
