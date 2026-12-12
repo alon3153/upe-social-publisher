@@ -1,74 +1,40 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניתוח ירידת קליקים 3-9.12 מול עדכון ה-spam 8-9.12.2026",
+      "action": "ניסוי LinkedIn executive-posting: 2 פוסטים שבועיים מפרופיל אישי של המייסד בפורמט case-story קצר (מקרה אמיתי + נתון + שאלה), ללא קישור חיצוני בגוף הפוסט — קישור בתגובה ראשונה בלבד",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "google_organic_geo",
+      "channel": "linkedin",
       "evidence": {
         "source": "scorecard",
-        "metric": "קליקים אורגניים/שבוע",
-        "value": 34,
-        "target": 300,
-        "unit": "",
-        "status": "❌"
-      },
-      "status": "candidate",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "קליקים אורגניים/שבוע: בסיס 34; יעד המדד 300. יש להשוות תקופות תואמות."
-    },
-    {
-      "category": "safe_auto",
-      "action": "הכנת רשימת מונחי מעקב מועמדים ל-Top-3 מתוך נתוני GSC הקיימים",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "google_organic_geo",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "מונחי מעקב ב-Top-3",
-        "value": 0,
+        "metric": "מנועי AI שנבדקו (לא אזכורים)",
+        "value": 3,
         "target": 3,
         "unit": "",
+        "status": "✅"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "מנועי AI שנבדקו (לא אזכורים): בסיס 3; יעד המדד 3. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "בדיקת ירידת חשיפות YouTube: זהה האם הפוסט המוביל מהתקופה הקודמת (65 impressions) גלש מחוץ לחלון הנוכחי — אם כן, תיעד כ'cliff מכני' ולא כקריסה; אל תשנה קצב עד לאחר הבדיקה",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "youtube",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "צמיחת חשיפות",
+        "value": -39.1,
+        "target": 10,
+        "unit": "%",
         "status": "❌"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות."
-    },
-    {
-      "category": "safe_auto",
-      "action": "אסטרטגיית תוכן LinkedIn: תמהיל פוסטים לפי 40/30/20/10",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "linkedin",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "נוכחות סושיאל (רצפה)",
-        "value": 33.0,
-        "target": 5,
-        "unit": "",
-        "status": "✅"
-      },
-      "status": "candidate",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 33.0; יעד המדד 5. יש להשוות תקופות תואמות."
-    },
-    {
-      "category": "safe_auto",
-      "action": "הכנת angle content לפרופילי מנהלים אישיים ב-LinkedIn (לא דף החברה)",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "linkedin",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "נוכחות סושיאל (רצפה)",
-        "value": 33.0,
-        "target": 5,
-        "unit": "",
-        "status": "✅"
-      },
-      "status": "candidate",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 33.0; יעד המדד 5. יש להשוות תקופות תואמות."
+      "success_metric": "צמיחת חשיפות: בסיס -39.1; יעד המדד 10. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
@@ -85,7 +51,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "tiktok": {
-      "max_posts_per_week": 3,
+      "max_posts_per_week": 2,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "youtube": {

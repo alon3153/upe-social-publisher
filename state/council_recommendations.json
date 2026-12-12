@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "scores": {
     "instagram": 32,
     "facebook": 28,
@@ -7,36 +7,14 @@
     "linkedin": 61,
     "youtube": 12,
     "google_organic_geo": 22,
-    "overall": 62
+    "overall": 55
   },
   "recommendations": [
     {
       "category": "gated",
       "priority": "P0",
-      "action_key": "top3-keyword-ranking-push",
-      "owner": "SEO lead מכין טיוטה; Alon מאשר לפני פרסום",
-      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות.",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "מונחי מעקב ב-Top-3",
-        "value": 0,
-        "target": 3,
-        "unit": "",
-        "status": "❌"
-      },
-      "evidence_url": null,
-      "target_url": "https://upe.co.il/טיולי-תמריץ-ארגוניים/",
-      "action": "בדוק אם לדפי הזדמנות שאינם ב-cooldown (טיולי-תמריץ-ארגוניים pos.2 — מחוץ ל-cooldown; נופש-חברה-בחול; הפקת-אירועים-עסקיים) קיים update_required=true ופתוח ב-issue. אם כן — הכן טיוטת עדכון ממוקד (תשובה-ראשית + FAQ תואם כוונה) לאישור. אל תשכתב דפים ב-cooldown (הפקת-כנסים עד 5.1.27, boutique-global עד 7.1.27).",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "google_organic_geo",
-      "status": "candidate",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
-    },
-    {
-      "category": "gated",
-      "priority": "P0",
       "action_key": "salesforce-attribution-fix",
-      "owner": "Marketing Ops מפיץ; Alon מאשר הפצה",
+      "owner": "executor drafts; Alon approves",
       "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
@@ -48,7 +26,7 @@
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הפץ את טיוטת הנחיית ייחוס המקורות הקיימת (deliverable: lead-source-guidance.md, status: draft_ready, לא הופצה ו-CRM לא שונה). הגדר כלל: לפני שמירת רשומה עם מקור 'Other' — בדוק referrer+UTM ב-GA4/GSC. שינוי תווית אינו מוסיף לידים לספירה הכוללת.",
+      "action": "הפץ את lead-source-guidance.md (draft_ready, לא הופצה) לצוות המכירות: הגדר כלל ל-Other ו-(none) — בדוק referrer + UTM ב-GA4 לפני שמירה. תיעוד UTM תקין על ערוצים דיגיטליים יאפשר הפרדה עתידית בין Google Organic לפייסבוק ולמקורות אחרים.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "channel": "leads",
       "status": "candidate",
@@ -58,19 +36,19 @@
       "category": "gated",
       "priority": "P1",
       "action_key": "linkedin-executive-posting",
-      "owner": "Content lead מכין טיוטות; מנכ״ל מאשר ומפרסם מפרופיל אישי",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 33.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+      "owner": "executor drafts; Alon approves",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 30.0; יעד המדד 5. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
-        "value": 33.0,
+        "value": 30.0,
         "target": 5,
         "unit": "",
         "status": "✅"
       },
-      "evidence_url": "https://voladolabs.ai/linkedin-marketing-for-b2b-whats-actually-working-in-2026/",
+      "evidence_url": "https://www.prosp.ai/library/linkedin-outreach/linkedin-2026-new-strategy-b2b-founders",
       "target_url": null,
-      "action": "הכן 2 טיוטות carousel קצר (3 שקפים) מפרופיל המנכ״ל — פורמט: נתון אמיתי מהפקה (כמו 100 מנהלים+מדבר+ים המלח) + לקח תפעולי + שאלה. פרסום רק אחרי אישור מפורש. אל תפרסם מדף החברה — פרופיל אישי מקבל 5-10x reach.",
+      "action": "הכן 2 טיוטות פוסט case-study מפרופיל המייסד: כל פוסט כולל נתון אמיתי מהפקה (לא AI-generated), תמונה ממשית מהשטח, ושאלה לקהל ה-CMO/HR. קישור לאתר בתגובה ראשונה, לא בגוף הפוסט. כל פוסט ממתין לאישור מפורש לפני פרסום.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "channel": "linkedin",
       "status": "candidate",
@@ -80,19 +58,19 @@
       "category": "gated",
       "priority": "P2",
       "action_key": "tiktok-behind-scenes",
-      "owner": "Content team מכין קליפים; Alon מאשר לפני פרסום",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 33.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+      "owner": "executor drafts; Alon approves",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 30.0; יעד המדד 5. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
-        "value": 33.0,
+        "value": 30.0,
         "target": 5,
         "unit": "",
         "status": "✅"
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הכן 3 קליפים 'מאחורי הקלעים' (60 שניות, vertical, ללא תסריט) מהפקה אמיתית — פרסם ב-TikTok ושתף ב-Instagram Reels לחיסכון בתפוקה. כל קליפ ממתין לאישור מפורש. אל תפרסם ללא אישור.",
+      "action": "הכן 2 קליפי 'מאחורי הקלעים' (60 שניות, vertical, ממשי וללא תסריט) מהפקה אמיתית — hook ויזואלי חזק ב-2 שניות הראשונות. פרסם ב-TikTok ושתף ב-Instagram Reels. כל קליפ ממתין לאישור אלון לפני פרסום.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "channel": "tiktok",
       "status": "candidate",
