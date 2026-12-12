@@ -13,6 +13,34 @@ CONTENT_IMAGES_DIR = os.environ.get("CONTENT_IMAGES_DIR", os.path.join(ROOT, "co
 IMAGE_BASE_URL = os.environ.get("IMAGE_BASE_URL", "").rstrip("/")
 
 
+def is_do_not_publish(data) -> bool:
+    """True when a day file carries the opt-out flag `do_not_publish: true`
+    (Alon decision 2026-12-12: unpublished viral_adapted posts)."""
+    return isinstance(data, dict) and data.get("do_not_publish") is True
+
+
+def do_not_publish_days(days_dir: Optional[str] = None) -> set:
+    """Day numbers where ANY language file is flagged do_not_publish. One flagged
+    file blocks the whole day, so a missing flag on a sibling language cannot let
+    the day through. Single source for every day-selection path."""
+    days_dir = days_dir or CONTENT_DAYS_DIR
+    out = set()
+    for f in glob.glob(os.path.join(days_dir, "*.json")):
+        try:
+            data = json.load(open(f, encoding="utf-8"))
+        except Exception:
+            continue
+        if not is_do_not_publish(data):
+            continue
+        day = data.get("day")
+        if day is None:
+            m = re.search(r"day(\d+)", os.path.basename(f))
+            day = m.group(1) if m else None
+        if day is not None:
+            out.add(int(day))
+    return out
+
+
 _LANG_PRIORITY = {"-en.": 0, "-es.": 1, "-he.": 99}
 
 
@@ -30,6 +58,7 @@ def load_all_content() -> dict:
     prefer EN over ES over HE (Hebrew is manually-posted-only and excluded from auto-pipeline).
     """
     candidates = {}  # day → list of (priority, filepath, data)
+    blocked = do_not_publish_days()
     for f in sorted(glob.glob(os.path.join(CONTENT_DAYS_DIR, "*.json"))):
         try:
             data = json.load(open(f, encoding="utf-8"))
@@ -44,6 +73,8 @@ def load_all_content() -> dict:
         # Skip Hebrew files entirely — they're for manual posting only
         if "-he." in os.path.basename(f):
             continue
+        if int(day) in blocked:
+            continue  # do_not_publish: never selectable (publish.py, get_day, catch-up)
         candidates.setdefault(int(day), []).append((_file_priority(f), f, data))
 
     result = {}

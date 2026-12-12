@@ -32,6 +32,8 @@ def main():
     if min_age > 0:
         cutoff = (datetime.date.today() - datetime.timedelta(days=min_age)).isoformat()
         rows = [r for r in rows if (r.get("scheduled_date") or "9999")[:10] <= cutoff]
+    blocked = daily.do_not_publish_days()  # flagged days are never re-surfaced for approval
+    rows = [r for r in rows if r.get("day") not in blocked]
     if not rows:
         print("No pending rows to resend.")
         return 0

@@ -40,6 +40,10 @@ def check_runway():
             days.append(int(m.group(1)))
     if not days:
         return ["⚠️ בנק התוכן: לא נמצאו קבצי content/days — הפרסום ייעצר!"]
+    from publishers.content import do_not_publish_days
+    days = [d for d in days if d not in do_not_publish_days()]  # flagged days are not runway
+    if not days:
+        return ["⚠️ בנק התוכן: כל הימים מסומנים do_not_publish — הפרסום ייעצר!"]
     max_day = max(set(days))
     try:
         pub = queue.published_days()

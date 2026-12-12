@@ -5,7 +5,7 @@ import os, re, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from publishers import queue, facebook, instagram, linkedin
-from publishers.content import find_image_path, find_image_url, get_day
+from publishers.content import find_image_path, find_image_url, get_day, do_not_publish_days
 
 # Anti-flood throttle: a personal LinkedIn PROFILE (Alon's, or an advocate's) must
 # never receive a burst of posts — it kills reach and reads as spam (founder-led
@@ -272,8 +272,14 @@ def main():
     deferred = 0
     auth_held = 0
     today = _today_il()
+    blocked_days = do_not_publish_days()
+    skipped_dnp = 0
     for r in rows:
         label = f"day{r['day']} {r['network']}/{r['account']}"
+        if r.get("day") in blocked_days:
+            skipped_dnp += 1
+            print(f"SKIP {label} -> day flagged do_not_publish; not published, row left untouched")
+            continue
         if _not_due(r, today):
             deferred += 1
             print(f"HOLD {label} -> scheduled for {r['scheduled_date'][:10]}; stays approved")
@@ -326,8 +332,10 @@ def main():
         holds.append(f"held {deferred} post(s) for a later run or date")
     if auth_held:
         holds.append(f"held {auth_held} LinkedIn post(s) for authorization repair")
+    if skipped_dnp:
+        holds.append(f"skipped {skipped_dnp} post(s) flagged do_not_publish")
     tail = f" ({'; '.join(holds)})" if holds else ""
-    print(f"Published {ok}/{len(rows) - deferred - auth_held}{tail}")
+    print(f"Published {ok}/{len(rows) - deferred - auth_held - skipped_dnp}{tail}")
     return 0
 
 
