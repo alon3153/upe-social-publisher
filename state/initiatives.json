@@ -18802,7 +18802,7 @@
     "channel": "leads",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "salesforce-attribution-fix",
-    "owner": "Marketing Ops מפיץ; Alon מאשר הפצה",
+    "owner": "executor drafts; Alon approves",
     "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות."
   },
   "2769e4c7": {
@@ -18963,8 +18963,8 @@
     "channel": "linkedin",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "linkedin-executive-posting",
-    "owner": "Content lead מכין טיוטות; מנכ״ל מאשר ומפרסם מפרופיל אישי",
-    "success_metric": "נוכחות סושיאל (רצפה): בסיס 33.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+    "owner": "executor drafts; Alon approves",
+    "success_metric": "נוכחות סושיאל (רצפה): בסיס 30.0; יעד המדד 5. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
@@ -19030,8 +19030,8 @@
     "channel": "tiktok",
     "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
     "action_key": "tiktok-behind-scenes",
-    "owner": "Content team מכין קליפים; Alon מאשר לפני פרסום",
-    "success_metric": "נוכחות סושיאל (רצפה): בסיס 33.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+    "owner": "executor drafts; Alon approves",
+    "success_metric": "נוכחות סושיאל (רצפה): בסיס 30.0; יעד המדד 5. יש להשוות תקופות תואמות.",
     "consecutive_failures": 0,
     "merged_from": [
       {
