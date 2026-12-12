@@ -9,6 +9,7 @@ import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from publishers import queue
+from publishers.content import do_not_publish_days
 
 
 def main():
@@ -20,8 +21,12 @@ def main():
     if not rows:
         print(f"No pending rows{f' for day {day}' if day else ''}.")
         return 0
+    blocked = do_not_publish_days()
     ok = 0
     for r in rows:
+        if r.get("day") in blocked:
+            print(f"SKIP id={r['id']} day={r.get('day')} flagged do_not_publish")
+            continue
         try:
             queue.mark(r["id"], status="approved")
             ok += 1

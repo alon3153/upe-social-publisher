@@ -6,7 +6,7 @@ import os, sys, json, glob, re, datetime, urllib.request, urllib.error, urllib.p
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from publishers import queue, linkedin
-from publishers.content import find_image_path
+from publishers.content import find_image_path, do_not_publish_days
 from publishers.state import load_state, get_published_days
 
 FN = (os.environ.get("SUPABASE_URL", "").rstrip("/")) + "/functions/v1/approve"
@@ -148,7 +148,8 @@ def carryover_pending(exclude_day=None):
     except Exception as e:
         print(f"warn: could not read carry-over pending rows: {e}")
         return []
-    return [r for r in rows if r.get("day") != exclude_day]
+    blocked = do_not_publish_days()
+    return [r for r in rows if r.get("day") != exclude_day and r.get("day") not in blocked]
 
 
 def carryover_html(rows):
@@ -274,7 +275,8 @@ def bank_days():
         m = re.search(r"day(\d+)-", os.path.basename(path))
         if m:
             days.add(int(m.group(1)))
-    return sorted(days)
+    # Days flagged do_not_publish (Alon decision 2026-12-12) are never selectable.
+    return sorted(days - do_not_publish_days(os.path.join(ROOT, "content", "days")))
 
 
 def pick_next_day():
