@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-28",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי LinkedIn executive-posting: 2 פוסטים שבועיים מפרופיל אישי של המייסד בפורמט case-story קצר (מקרה אמיתי + נתון + שאלה), ללא קישור חיצוני בגוף הפוסט — קישור בתגובה ראשונה בלבד",
+      "action": "ניסוי LinkedIn: שבוע אחד של 3 פוסטים מפרופיל אישי של מנהל (לא מדף החברה) — פורמט carousel/document בנושא case study מהפקה אמיתית; מדוד impressions ו-interactions ביחס לממוצע הנוכחי (66 חשיפות/שבוע מדף החברה) כנקודת השוואה",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "linkedin",
       "evidence": {
         "source": "scorecard",
-        "metric": "מנועי AI שנבדקו (לא אזכורים)",
-        "value": 3,
-        "target": 3,
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 26.0,
+        "target": 5,
         "unit": "",
         "status": "✅"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "מנועי AI שנבדקו (לא אזכורים): בסיס 3; יעד המדד 3. יש להשוות תקופות תואמות."
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 26.0; יעד המדד 5. יש להשוות תקופות תואמות."
     },
     {
       "category": "safe_auto",
-      "action": "בדיקת ירידת חשיפות YouTube: זהה האם הפוסט המוביל מהתקופה הקודמת (65 impressions) גלש מחוץ לחלון הנוכחי — אם כן, תיעד כ'cliff מכני' ולא כקריסה; אל תשנה קצב עד לאחר הבדיקה",
+      "action": "ניסוי TikTok/Instagram: תייג 2 פוסטי הפקה קיימים בשבוע הבא עם hashtag ספציפי (#אירועיחברה2027 / #corporateevents) ומדוד האם reach מחוץ לעוקבים קיימים גדל — מדד ביניים ל-7 ימים",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "youtube",
+      "channel": "tiktok",
       "evidence": {
         "source": "scorecard",
-        "metric": "צמיחת חשיפות",
-        "value": -39.1,
-        "target": 10,
-        "unit": "%",
-        "status": "❌"
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 26.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "צמיחת חשיפות: בסיס -39.1; יעד המדד 10. יש להשוות תקופות תואמות."
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 26.0; יעד המדד 5. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
@@ -47,11 +47,11 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
-      "max_posts_per_week": 4,
+      "max_posts_per_week": 3,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "tiktok": {
-      "max_posts_per_week": 2,
+      "max_posts_per_week": 3,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "youtube": {
@@ -60,11 +60,11 @@
     }
   },
   "channel_priority": [
-    "linkedin",
+    "tiktok",
     "instagram",
     "facebook",
     "youtube",
-    "tiktok"
+    "linkedin"
   ],
   "channel_plan_basis": [
     "facebook: מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם.",
