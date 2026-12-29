@@ -1,40 +1,74 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי LinkedIn: שבוע אחד של 3 פוסטים מפרופיל אישי של מנהל (לא מדף החברה) — פורמט carousel/document בנושא case study מהפקה אמיתית; מדוד impressions ו-interactions ביחס לממוצע הנוכחי (66 חשיפות/שבוע מדף החברה) כנקודת השוואה",
+      "action": "ניסוי LinkedIn: פרסום מקביל של תוכן זהה מפרופיל אישי של מנהל בכיר לעומת דף החברה — השווה חשיפות ואינטראקציות לאחר 4 שבועות",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "linkedin",
       "evidence": {
         "source": "scorecard",
-        "metric": "נוכחות סושיאל (רצפה)",
-        "value": 26.0,
-        "target": 5,
+        "metric": "מונחי מעקב ב-Top-3",
+        "value": 0,
+        "target": 3,
         "unit": "",
-        "status": "✅"
+        "status": "❌"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 26.0; יעד המדד 5. יש להשוות תקופות תואמות."
+      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות."
     },
     {
       "category": "safe_auto",
-      "action": "ניסוי TikTok/Instagram: תייג 2 פוסטי הפקה קיימים בשבוע הבא עם hashtag ספציפי (#אירועיחברה2027 / #corporateevents) ומדוד האם reach מחוץ לעוקבים קיימים גדל — מדד ביניים ל-7 ימים",
+      "action": "ניסוי קדנס TikTok: מדוד האם 4 פוסטים/שבוע שומרים על יחס reach/impressions (1,304/243,484) — או שקליפ בודד אחראי למרבית החשיפות",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "tiktok",
       "evidence": {
         "source": "scorecard",
         "metric": "נוכחות סושיאל (רצפה)",
-        "value": 26.0,
+        "value": 27.0,
         "target": 5,
         "unit": "",
         "status": "✅"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 26.0; יעד המדד 5. יש להשוות תקופות תואמות."
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 27.0; יעד המדד 5. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "הנחיית תוכן LinkedIn: הכן 2 טיוטות carousel (3 שקפים, PDF native) מנתוני הפקה אמיתיים — ללא קישור חיצוני בגוף הפוסט; הקישור בתגובה הראשונה",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "linkedin",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 27.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 27.0; יעד המדד 5. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "הנחיית תוכן GSC: זהה שאלות שעמדתן 4-15 (כגון 'גיבוש' pos.3.4, 'הפקת אירועים לחברות' pos.19) ובדוק אם דפי ההזדמנות הרלוונטיים נמצאים בחלון cooldown לפני כל המלצת שינוי",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "google_organic_geo",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "קליקים אורגניים/שבוע",
+        "value": 34,
+        "target": 300,
+        "unit": "",
+        "status": "❌"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "קליקים אורגניים/שבוע: בסיס 34; יעד המדד 300. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
@@ -43,27 +77,27 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "instagram": {
-      "max_posts_per_week": 5,
+      "max_posts_per_week": 7,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
-      "max_posts_per_week": 3,
+      "max_posts_per_week": 4,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "tiktok": {
-      "max_posts_per_week": 3,
+      "max_posts_per_week": 4,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "youtube": {
-      "max_posts_per_week": 1,
+      "max_posts_per_week": 2,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     }
   },
   "channel_priority": [
     "tiktok",
     "instagram",
-    "facebook",
     "youtube",
+    "facebook",
     "linkedin"
   ],
   "channel_plan_basis": [

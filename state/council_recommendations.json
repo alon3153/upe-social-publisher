@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "scores": {
     "instagram": 42,
-    "facebook": 38,
+    "facebook": 18,
     "tiktok": 55,
     "linkedin": 12,
-    "youtube": 28,
+    "youtube": 38,
     "google_organic_geo": 14,
-    "overall": 51
+    "overall": 55
   },
   "recommendations": [
     {
       "category": "gated",
       "priority": "P0",
       "action_key": "salesforce-attribution-fix",
-      "owner": "Marketing Ops מפיצ; Alon מאשר הפצה",
+      "owner": "executor drafts; Alon approves",
       "success_metric": "ייחוס לידים: בסיס לא-מיוחס; יעד המדד מקור אמיתי. יש להשוות תקופות תואמות.",
       "evidence": {
         "source": "scorecard",
@@ -26,9 +26,31 @@
       },
       "evidence_url": null,
       "target_url": null,
-      "action": "הפץ את טיוטת הנחיית ייחוס המקורות הקיימת (deliverable: lead-source-guidance.md, status: draft_ready, לא הופצה) — הגדר כלל עבור Other ו-(none): בדוק referrer + UTM ב-GA4/GSC לפני שמירה; הפצה לצוות מכירות בלבד לאחר אישור; שינוי תווית אינו מוסיף לידים לספירה",
+      "action": "הפץ את lead-source-guidance.md הקיימת (draft_ready, לא הופצה — deliverable מ-2026-09-13) לאחר אישור; הגדר כלל: לפני שמירת Other/(none) בדוק UTM/referrer ב-GA4; אין ליצור מסמך חדש — הטיוטה קיימת.",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "channel": "google_organic_geo",
+      "channel": "leads",
+      "status": "candidate",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
+    },
+    {
+      "category": "gated",
+      "priority": "P1",
+      "action_key": "linkedin-executive-posting",
+      "owner": "executor drafts; Alon approves",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 27.0; יעד המדד 5. יש להשוות תקופות תואמות.",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 27.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅"
+      },
+      "evidence_url": "https://digitelia.co/blog/linkedin-organic-strategy-2026-b2b-brands/",
+      "target_url": "https://www.linkedin.com/feed/update/urn:li:share:7541801488122171392",
+      "action": "הפעל initiative d477123a: הכן 2 טיוטות carousel (3 שקפים, PDF native, ללא קישור בגוף הפוסט) מפרופיל אישי של מנכ\"ל — נושאים: תובנה מהפקה אמיתית + שאלה לקהל; founder-led content מדווח כ-5-10x reach גבוה יותר מדף ארגוני ב-2026; כל פוסט ממתין לאישור.",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "channel": "linkedin",
       "status": "candidate",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי."
     }
