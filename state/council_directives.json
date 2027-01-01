@@ -1,29 +1,12 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי פורמט slideshow ב-TikTok (photo carousel): הכן 2 טיוטות slideshow (5-7 שקפים) עם 'יעדי הפקה מפתיעים — 130 מקומות שהפקנו בהם אירועי חברה'. בדוק watch-completion rate לעומת קליפי וידאו קיימים.",
+      "action": "ניסוי cadence YouTube: צמצום לפוסט 1-2 בשבוע עם תיאורים מלאים (300+ מילים, מונחי חיפוש בעברית ואנגלית, timestamp), ומדידת CTR מהתיאור לדף שירות — לפני הרחבת הפקת תוכן",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "tiktok",
-      "evidence": {
-        "source": "scorecard",
-        "metric": "נוכחות סושיאל (רצפה)",
-        "value": 24.0,
-        "target": 5,
-        "unit": "",
-        "status": "✅"
-      },
-      "status": "candidate",
-      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "נוכחות סושיאל (רצפה): בסיס 24.0; יעד המדד 5. יש להשוות תקופות תואמות."
-    },
-    {
-      "category": "safe_auto",
-      "action": "הכן רשימת 5 שאלות GSC עם CTR<2% ו-pos.4-15 (מחוץ ל-cooldown) כמועמדים לעדכון answer-first — רשימה לאישור בלבד, ללא עריכת דפים.",
-      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "google_organic_geo",
+      "channel": "youtube",
       "evidence": {
         "source": "scorecard",
         "metric": "קליקים אורגניים/שבוע",
@@ -35,15 +18,32 @@
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
       "success_metric": "קליקים אורגניים/שבוע: בסיס 34; יעד המדד 300. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "בדיקת אפשרות רענון snapshot GSC: תיאום עם ספק המדידה לקבלת חלון 7 ימים אחרון בתדירות שבועית — כדי לקיים את תנאי ≤8 ימים ולאפשר קבלת החלטות SEO בזמן אמת",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "google_organic_geo",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "עדכניות snapshot אורגני (ימים)",
+        "value": 23,
+        "target": "≤8",
+        "unit": "",
+        "status": "❌"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "עדכניות snapshot אורגני (ימים): בסיס 23; יעד המדד ≤8. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
     "facebook": {
-      "max_posts_per_week": 2,
+      "max_posts_per_week": 1,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "instagram": {
-      "max_posts_per_week": 7,
+      "max_posts_per_week": 4,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
@@ -51,7 +51,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "tiktok": {
-      "max_posts_per_week": 4,
+      "max_posts_per_week": 3,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "youtube": {
@@ -62,8 +62,8 @@
   "channel_priority": [
     "tiktok",
     "instagram",
-    "linkedin",
     "youtube",
+    "linkedin",
     "facebook"
   ],
   "channel_plan_basis": [
