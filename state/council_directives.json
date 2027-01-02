@@ -1,40 +1,57 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "source": "daily-council",
   "directives": [
     {
       "category": "safe_auto",
-      "action": "ניסוי cadence YouTube: צמצום לפוסט 1-2 בשבוע עם תיאורים מלאים (300+ מילים, מונחי חיפוש בעברית ואנגלית, timestamp), ומדידת CTR מהתיאור לדף שירות — לפני הרחבת הפקת תוכן",
+      "action": "ניסוי תוכן LinkedIn — carousel מנהלים (3 שקפים): נתון ממשי מהפקה + שאלה לקהל, מפרופיל אישי של מנכ\"ל/מנהל בכיר ולא מדף החברה; לפחות 60-90 דקות ראשונות עם engagement זרע ממנהלים נוספים",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
-      "channel": "youtube",
+      "channel": "linkedin",
       "evidence": {
         "source": "scorecard",
-        "metric": "קליקים אורגניים/שבוע",
-        "value": 34,
-        "target": 300,
+        "metric": "נוכחות סושיאל (רצפה)",
+        "value": 22.0,
+        "target": 5,
+        "unit": "",
+        "status": "✅"
+      },
+      "status": "candidate",
+      "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
+      "success_metric": "נוכחות סושיאל (רצפה): בסיס 22.0; יעד המדד 5. יש להשוות תקופות תואמות."
+    },
+    {
+      "category": "safe_auto",
+      "action": "בדיקת top_opportunities בעברית — 'אירועים לחברות' (pos 18.6, 1,345 impressions) ו-'הפקות אירועים לחברות' (pos 19.0, 471 impressions) מפנות לדף הבית; לבדוק אם קיים issue פתוח עם update_required=true לפני כל עדכון, ולהימנע מדפים ב-cooldown",
+      "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
+      "channel": "google_organic_geo",
+      "evidence": {
+        "source": "scorecard",
+        "metric": "מונחי מעקב ב-Top-3",
+        "value": 0,
+        "target": 3,
         "unit": "",
         "status": "❌"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "קליקים אורגניים/שבוע: בסיס 34; יעד המדד 300. יש להשוות תקופות תואמות."
+      "success_metric": "מונחי מעקב ב-Top-3: בסיס 0; יעד המדד 3. יש להשוות תקופות תואמות."
     },
     {
       "category": "safe_auto",
-      "action": "בדיקת אפשרות רענון snapshot GSC: תיאום עם ספק המדידה לקבלת חלון 7 ימים אחרון בתדירות שבועית — כדי לקיים את תנאי ≤8 ימים ולאפשר קבלת החלטות SEO בזמן אמת",
+      "action": "Google Organic Snapshot — לתזמן ריענון GSC snapshot בתוך 8 ימים (יעד ≤8 ימים) כדי לסגור את פער עדכניות הנתונים; snapshot הנוכחי מיושן ב-24 ימים",
       "detail": "הצעה לבדיקה על בסיס המדד המתועד; לא בוצע שינוי.",
       "channel": "google_organic_geo",
       "evidence": {
         "source": "scorecard",
         "metric": "עדכניות snapshot אורגני (ימים)",
-        "value": 23,
+        "value": 24,
         "target": "≤8",
         "unit": "",
         "status": "❌"
       },
       "status": "candidate",
       "expected_impact": "מועמדת לניסוי; אין תחזית לתוספת לידים, קליקים או הכנסה.",
-      "success_metric": "עדכניות snapshot אורגני (ימים): בסיס 23; יעד המדד ≤8. יש להשוות תקופות תואמות."
+      "success_metric": "עדכניות snapshot אורגני (ימים): בסיס 24; יעד המדד ≤8. יש להשוות תקופות תואמות."
     }
   ],
   "channel_cadence": {
@@ -43,7 +60,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "instagram": {
-      "max_posts_per_week": 4,
+      "max_posts_per_week": 5,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "linkedin": {
@@ -51,7 +68,7 @@
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "tiktok": {
-      "max_posts_per_week": 3,
+      "max_posts_per_week": 5,
       "reason": "מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם."
     },
     "youtube": {
@@ -62,9 +79,9 @@
   "channel_priority": [
     "tiktok",
     "instagram",
-    "youtube",
     "linkedin",
-    "facebook"
+    "facebook",
+    "youtube"
   ],
   "channel_plan_basis": [
     "facebook: מכסה מוצעת לבדיקה בתקופת המדידה; אין מסקנה סיבתית על אלגוריתם.",
